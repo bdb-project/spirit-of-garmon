@@ -1,0 +1,269 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<trizbort version="1.5.9.3">
+	<info>
+		<title>The Spirit of Garmon</title>
+		<author>Garry Francis</author>
+	</info>
+	<map>
+		<room id="14" name="Top of Path" subtitle="" x="80" y="80" w="80" h="40" region="Cold" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Mountain|Top of path|Snow|Boulder</objects>
+		</room>
+		<room id="15" name="Edge of Precipice" subtitle="" x="200" y="80" w="80" h="40" region="Cold" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Mountain|Edge of precipice|Snow|Stone tower|Suspension bridge|Stone block|(Ancient amulet)|(Gold chain)</objects>
+		</room>
+		<room id="18" name="Rugged Path" subtitle="" x="560" y="80" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Rugged path|Stone tower</objects>
+		</room>
+		<room id="20" name="Ridge Over Chasm" subtitle="" x="320" y="160" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Ridge|Chasm|Mouth of tunnel|Suspension bridge|Support ropes|Walkway</objects>
+		</room>
+		<room id="21" name="Suspension Bridge" subtitle="" x="440" y="160" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Chasm|Suspension bridge|Support ropes|Walkway</objects>
+		</room>
+		<room id="22" name="East End of Bridge" subtitle="" x="560" y="160" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Chasm|Suspension bridge|Support ropes|Walkway|Rugged path</objects>
+		</room>
+		<line id="47">
+			<dock index="0" id="14" port="e" />
+			<dock index="1" id="15" port="w" />
+		</line>
+		<line id="50" style="dashed">
+			<dock index="0" id="20" port="e" />
+			<dock index="1" id="21" port="w" />
+		</line>
+		<line id="54">
+			<dock index="0" id="21" port="e" />
+			<dock index="1" id="22" port="w" />
+		</line>
+		<room id="92" name="The Spirit of Garmon (Garry Francis)" subtitle="" x="-300" y="-360" w="960" h="40" region="NoRegion" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="None" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw" />
+		</room>
+		<room id="69" name="Small Forest" subtitle="" x="-60" y="80" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Forest|Trees|Treeless area|Large branch</objects>
+		</room>
+		<room id="72" name="Vast Valley" subtitle="" x="-180" y="160" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" isDark="yes" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Valley|Hut|Vegetation|Tall rocks|Bulk grass|(Dry grass)|(Rations)|</objects>
+		</room>
+		<room id="73" name="Treeless Area" subtitle="" x="-60" y="160" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Forest|Treeless area|Mountain range</objects>
+		</room>
+		<room id="74" name="Snowy Path" subtitle="" x="80" y="160" w="80" h="40" region="Cold" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Mountain|Snowy path|Snow|(Crack in the rock)|(Traces of a recent landslide)</objects>
+		</room>
+		<room id="75" name="Long Tunnel" subtitle="" x="200" y="160" w="80" h="40" region="Dark" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="BottomRight" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Tunnel|Circles of light|Spider web</objects>
+		</room>
+		<room id="76" name="Top of Monolith" subtitle="" x="-300" y="160" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Tallest rock|Valley|Mountains|Bronze key</objects>
+		</room>
+		<room id="77" name="Depression in Rocks" subtitle="" x="-300" y="240" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Group of rocks|Tallest rock|Depression|(Heavy trapdoor)</objects>
+		</room>
+		<room id="78" name="Foot of Rocks" subtitle="" x="-180" y="240" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Tall rocks|Valley|Bulk grass|(Grass)</objects>
+		</room>
+		<room id="79" name="Foot of Mountain" subtitle="" x="-60" y="240" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Treeless area|Foot of mountain|Path|Campfire|Coals|(Glowing coals)|(Small crackling fire)</objects>
+		</room>
+		<room id="80" name="Base of Path" subtitle="" x="80" y="240" w="80" h="40" region="Cold" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Mountain|Base of path|Snow|Footprints</objects>
+		</room>
+		<room id="81" name="Mountain Path" subtitle="" x="200" y="240" w="80" h="40" region="Cold" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Mountain|Path|Boulders|Snow|Massive warrior|(Legendary sword/Valascar)|(Hilt)|(Leather sandals)|(Leather laces)</objects>
+		</room>
+		<room id="83" name="In Spoon of Catapult" subtitle="" x="560" y="-240" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Catapult|Rope|Ring|Spoon|Very heavy stones</objects>
+		</room>
+		<room id="86" name="Behind Stone Tower" subtitle="" x="560" y="-320" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Stone tower|Catapult|Rope|Ring|Spoon|Bodies</objects>
+		</room>
+		<room id="89" name="Foot of Stone Tower" subtitle="" x="560" y="0" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Stone tower|Rugged path|Front door|Corpses|(Soldiers)</objects>
+		</room>
+		<room id="93" name="Top of Tower" subtitle="" x="560" y="-160" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Top of tower|Archway|Stairs</objects>
+		</room>
+		<room id="94" name="Sumptuous Hall" subtitle="" x="560" y="-80" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Front door|Stairs|Hall|Carpets|Cushions|Iron brackets|Timber beam|Grenhor|Black cape|(Pool of blood)|(Head)|Helda</objects>
+		</room>
+		<line id="138">
+			<dock index="0" id="69" port="s" />
+			<dock index="1" id="73" port="n" />
+		</line>
+		<line id="141" startText="D" endText="U">
+			<dock index="0" id="14" port="s" />
+			<dock index="1" id="74" port="n" />
+		</line>
+		<line id="158" style="dashed" flow="oneWay" startText="CUT ROPE">
+			<dock index="0" id="83" port="s" />
+			<dock index="1" id="93" port="n" />
+		</line>
+		<line id="161" startText="IN" endText="OUT">
+			<dock index="0" id="86" port="s" />
+			<dock index="1" id="83" port="n" />
+		</line>
+		<line id="167" startText="D" endText="U">
+			<dock index="0" id="89" port="s" />
+			<dock index="1" id="18" port="n" />
+		</line>
+		<line id="169" startText="D" endText="U">
+			<dock index="0" id="18" port="s" />
+			<dock index="1" id="22" port="n" />
+		</line>
+		<line id="177" style="dashed">
+			<dock index="0" id="75" port="e" />
+			<dock index="1" id="20" port="w" />
+		</line>
+		<line id="178" style="dashed">
+			<dock index="0" id="74" port="e" />
+			<dock index="1" id="75" port="w" />
+		</line>
+		<line id="180">
+			<dock index="0" id="72" port="e" />
+			<dock index="1" id="73" port="w" />
+		</line>
+		<line id="181">
+			<dock index="0" id="73" port="s" />
+			<dock index="1" id="79" port="n" />
+		</line>
+		<line id="182" startText="D" endText="U">
+			<dock index="0" id="74" port="s" />
+			<dock index="1" id="80" port="n" />
+		</line>
+		<line id="186" startText="E,U" endText="W,D">
+			<dock index="0" id="79" port="e" />
+			<dock index="1" id="80" port="w" />
+		</line>
+		<line id="187">
+			<dock index="0" id="80" port="e" />
+			<dock index="1" id="81" port="w" />
+		</line>
+		<line id="190">
+			<dock index="0" id="72" port="s" />
+			<dock index="1" id="78" port="n" />
+		</line>
+		<line id="193" startText="D" endText="U">
+			<dock index="0" id="76" port="s" />
+			<dock index="1" id="77" port="n" />
+		</line>
+		<line id="194" startText="D" endText="U">
+			<dock index="0" id="77" port="e" />
+			<dock index="1" id="78" port="w" />
+		</line>
+		<room id="208" name="Ancient Tomb" subtitle="" x="-300" y="320" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Tomb|Heavy trapdoor|Dust and cobwebs|Light from opening|Stone throne|Warrior|(Battle axe)|(Torch)|(Urn)|(Lid)|(Ashes)</objects>
+		</room>
+		<room id="209" name="In Front of Small Cave" subtitle="" x="-180" y="320" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Tall rocks|Side of valley|Animal tracks|Small cave</objects>
+		</room>
+		<room id="213" name="Small Cave" subtitle="" x="-180" y="400" w="80" h="40" region="Dark" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Small cave|Animal bones|Brown bear|Pelt</objects>
+		</room>
+		<line id="226" style="dashed" startText="IN" endText="OUT">
+			<dock index="0" id="77" port="s" />
+			<dock index="1" id="208" port="n" />
+		</line>
+		<line id="228">
+			<dock index="0" id="78" port="s" />
+			<dock index="1" id="209" port="n" />
+		</line>
+		<line id="235">
+			<dock index="0" id="209" port="s" />
+			<dock index="1" id="213" port="n" />
+		</line>
+		<room id="232" name="Legend" subtitle="" x="-300" y="-320" w="80" h="40" region="NoRegion" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="0" cornerTopRight="0" cornerBottomLeft="0" cornerBottomRight="0" borderstyle="None" description="" roomFill="#FFFFFF" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw" />
+		</room>
+		<room id="240" name="Start Room" subtitle="" x="-300" y="-280" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="0" cornerTopRight="0" cornerBottomLeft="0" cornerBottomRight="0" borderstyle="Solid" isDark="yes" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw" />
+		</room>
+		<room id="241" name="Normal Room" subtitle="" x="-300" y="-220" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="0" cornerTopRight="0" cornerBottomLeft="0" cornerBottomRight="0" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw" />
+		</room>
+		<room id="286" name="Dark Room" subtitle="" x="-300" y="-100" w="80" h="40" region="Dark" handDrawn="no" allcornersequal="no" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="0" cornerTopRight="0" cornerBottomLeft="0" cornerBottomRight="0" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw" />
+		</room>
+		<room id="1113" name="Copyright © Garry Francis 2026" subtitle="" x="460" y="400" w="180" h="40" region="NoRegion" handDrawn="no" allcornersequal="yes" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="None" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw" />
+		</room>
+		<line id="66" startText="D" endText="U">
+			<dock index="0" id="93" port="s" />
+			<dock index="1" id="94" port="n" />
+		</line>
+		<room id="1" name="Cold Room" subtitle="" x="-300" y="-160" w="80" h="40" region="Cold" handDrawn="no" allcornersequal="yes" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw" />
+		</room>
+		<line id="2">
+			<dock index="0" id="86" port="w" />
+			<dock index="1" id="89" port="w" />
+		</line>
+		<line id="3">
+			<dock index="0" id="86" port="e" />
+			<dock index="1" id="89" port="e" />
+		</line>
+		<line id="4" style="dashed" flow="oneWay">
+			<dock index="0" id="94" port="s" />
+			<dock index="1" id="89" port="n" />
+		</line>
+		<room id="5" name="Inside Hut" subtitle="" x="-180" y="80" w="80" h="40" region="Normal" handDrawn="no" allcornersequal="yes" ellipse="no" roundedCorners="no" octagonal="no" cornerTopLeft="1" cornerTopRight="1" cornerBottomLeft="1" cornerBottomRight="1" borderstyle="Solid" description="" roomFill="" secondFill="" secondFillLocation="Bottom" roomBorder="" roomLargeText="" roomSmallText="">
+			<objects at="wsw">Hut|Thatched grass roof|Old man|Old man's features</objects>
+		</room>
+		<line id="6">
+			<dock index="0" id="5" port="s" />
+			<dock index="1" id="72" port="n" />
+		</line>
+	</map>
+	<settings>
+		<colors>
+			<canvas>White</canvas>
+			<fill>#FFFF99</fill>
+			<border>Black</border>
+			<line>Black</line>
+			<selectedLine>Gold</selectedLine>
+			<hoverLine>DarkOrange</hoverLine>
+			<largeText>Black</largeText>
+			<smallText>Black</smallText>
+			<lineText>Black</lineText>
+			<grid>#F5F5F5</grid>
+		</colors>
+		<regions>
+			<Cold Name="Cold" TextColor="Black">#80FFFF</Cold>
+			<Dark Name="Dark" TextColor="Black">Silver</Dark>
+			<Dead Name="Dead" TextColor="White">Red</Dead>
+			<NoRegion Name="NoRegion" TextColor="Black">White</NoRegion>
+			<Normal Name="Normal" TextColor="Black">#FFFF80</Normal>
+		</regions>
+		<fonts>
+			<room size="12">Arial</room>
+			<object size="12">Arial Narrow</object>
+			<line size="12">Arial Narrow</line>
+		</fonts>
+		<grid>
+			<snapTo>yes</snapTo>
+			<visible>yes</visible>
+			<showOrigin>yes</showOrigin>
+			<size>20</size>
+		</grid>
+		<lines>
+			<width>1</width>
+			<handDrawn>no</handDrawn>
+			<arrowSize>8</arrowSize>
+			<textOffset>4</textOffset>
+		</lines>
+		<rooms>
+			<darknessStripeSize>10</darknessStripeSize>
+			<objectListOffset>4</objectListOffset>
+			<connectionStalkLength>20</connectionStalkLength>
+			<preferredDistanceBetweenRooms>40</preferredDistanceBetweenRooms>
+			<defaultRoomName>Cave</defaultRoomName>
+		</rooms>
+		<ui>
+			<handleSize>8</handleSize>
+			<snapToElementSize>8</snapToElementSize>
+		</ui>
+		<keypadNavigation>
+			<creationModifier>control</creationModifier>
+			<unexploredModifier>alt</unexploredModifier>
+		</keypadNavigation>
+	</settings>
+</trizbort>

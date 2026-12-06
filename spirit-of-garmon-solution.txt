@@ -1,0 +1,126 @@
+The Spirit of Garmon
+By Garry Francis
+For Z-code interpreters
+
+Solution by Garry Francis
+----------------------------------------
+This is a minimal solution. You'll need to EXAMINE lots of things for this solution to make sense. Some optional (but significant) commands are shown in parentheses. These can be omitted once you know what to do. The old man in the hut is a valuable source of information, so ask him about anything you can think of. If you get stuck, use the HINT command.
+
+(I) (you're carrying some rations)
+(N)
+(TALK TO MAN) (kill Grenhor to break spell, but need legendary sword and amulet)
+(ASK HIM ABOUT GRENHOR) (he's hungry, can't answer questions on empty stomach)
+(GIVE RATIONS TO MAN) (he will now answer your questions)
+(ASK HIM ABOUT GRENHOR) (he confirms that you need legendary sword and amulet)
+(ASK HIM ABOUT SWORD) (legendary sword named Valascar can slice thru most stuff)
+(ASK HIM ABOUT VALASCAR) (need it to kill Grenhor, he doesn't know where it is)
+(ASK HIM ABOUT AMULET) (Grenhor locked it in a stone block on top of mountain)
+(ASK HIM ABOUT BLOCK) (it's at top of mountain, but need Valascar to split it)
+(ASK HIM ABOUT BEAR, CASTLE, CAVE, CUSTODIAN, RATIONS, GARMON, HELDA, HIMSELF, HUT, MAGIC, ME, MONOLITHS, MOUNTAINS, TOMB, TRAPDOOR, WARRIOR, ZORAN)
+(THANK MAN) ("You're welcome.")
+(S)
+S
+(X GRASS) (it looks flammable as it's very dry)
+GET GRASS
+U
+X DEPRESSION (you find a trapdoor)
+(OPEN IT) (it's locked)
+(X TALLEST ROCK) (it's extended in a rude gesture towards the gods)
+U
+(X MOUNTAINS) (your objective lies beyond those mountains)
+GET KEY
+D
+UNLOCK TRAPDOOR WITH KEY
+OPEN IT
+(DROP KEY)
+IN
+X TOMB (you find a torch and wonder what else is to be found here)
+G (you find an urn)
+X WARRIOR (you find a battle axe)
+GET ALL (battle axe, urn and torch taken)
+OUT
+D
+N
+E
+N
+(GET BRANCH) (it's still attached to a tree)
+CUT BRANCH WITH AXE
+GET IT
+S
+S
+(X COALS) (they're still warm to the touch)
+BLOW ON COALS (you revive them, but that'll only last for a few seconds)
+PUT GRASS ON COALS (it catches alight, but won't last long)
+LIGHT TORCH WITH FIRE (it should last quite a while)
+N
+W
+S
+S
+S
+(X BEAR) (it has a thick fur)
+(X FUR) (your people prize it for warm clothing during winter)
+(GET FUR) (the bear isn't likely to give up its fur without a fight)
+KILL BEAR WITH AXE
+(GET FUR) (you'll have to skin the bear with something sharp)
+SKIN BEAR WITH AXE (you lay it out on the floor when finished)
+GET PELT
+WEAR IT
+N
+N
+N
+E
+S
+E
+E
+OPEN URN
+THROW ASHES AT WARRIOR (he's temporarily blinded and roars in anger)
+KILL WARRIOR WITH AXE (he drops his sword)
+(DROP URN, LID AND AXE)
+GET SWORD
+(X IT) (there are magical engravings on the hilt)
+(X HILT) (you feel and make out the word 'Valascar')
+X WARRIOR (you take off his sandals)
+(X SANDALS) (they have long laces)
+GET LACES
+W
+U
+U
+(PUSH BOULDER) (you'll need to pry it with a lever)
+PRY BOULDER WITH BRANCH (it rolls down hill causing a landslide)
+E
+(X BLOCK) (it's half buried in the snow)
+CHOP BLOCK WITH SWORD (you cleave it into two and amulet falls into snow)
+GET AMULET
+(X IT) (it's a symbol of high magic attached to a gold chain)
+WEAR IT
+W
+D (there's now traces of a landslide and a crack in the rock)
+E
+(X WEB) (it's a spider web, not a cobweb)
+BURN WEB WITH TORCH (large hairy thing skitters off into darkness)
+E
+(X BRIDGE) (one of the support ropes is frayed)
+REPAIR ROPE WITH LACES (the support rope is not likely to snap now)
+E
+E
+U
+U
+(X CORPSES) (they've been frozen in time, solidified in mid battle)
+E
+(X CATAPAULT) (it's primed in readiness for the next assault)
+IN (you clamber into the spoon of the catapult)
+(GET STONES) (they're too heavy, you'll have to drop everything you're carrying)
+DROP ALL
+GET STONES
+THROW THEM OUT OF CATAPULT
+GET ALL
+CUT ROPE WITH SWORD (or AXE) (you're thrown onto the top of the tower)
+D
+KILL GRENHOR WITH SWORD (the amulet protects you)
+LIFT BEAM (you lift it out of the brackets and drop it on the floor)
+OPEN DOOR
+(S) (you can't leave Helda behind)
+(X HELDA) (she's asleep from Grenhor's spell)
+WAKE HELDA (she says "Let's get out of here. You lead the way and I'll follow.")
+S (the stone corpses are now alive and you're treated like a hero)
+***THE END***

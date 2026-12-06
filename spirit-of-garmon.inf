@@ -1,0 +1,4114 @@
+!% -~S
+!% $OMIT_UNUSED_ROUTINES=1
+!% $ZCODE_COMPACT_GLOBALS=1
+!% $ZCODE_LESS_DICT_DATA=1
+!% $ZCODE_MAX_INLINE_STRING=9999
+!% $MAX_ABBREVS=96
+!========================================
+! The Spirit of Garmon
+! Zoran the Warrior series #1 of 2
+! Copyright © 2026 Garry Francis
+!========================================
+!Constant DEBUG;
+
+Abbreviate "suspension bridge";             !    10x17, saved   132
+Abbreviate "(with the axe)^";               !     8x18, saved   110
+Abbreviate "Prince of Evil";                !    11x16, saved   136
+Abbreviate " towards the ";                 !    10x13, saved    95
+Abbreviate "support rope";                  !    12x12, saved   108
+Abbreviate "You can't ";                    !    57x12, saved   558
+Abbreviate " something";                    !    26x10, saved   196
+Abbreviate "front door";                    !    11x10, saved    76
+Abbreviate " anything";                     !    25x 9, saved   166
+Abbreviate " through";                      !    16x 8, saved    87
+Abbreviate "catapult";                      !    14x 8, saved    75
+Abbreviate "already ";                      !    29x 8, saved   165
+Abbreviate " of the ";                      !   100x 8, saved   591
+Abbreviate " in the ";                      !    43x 8, saved   249
+Abbreviate "mountain";                      !    33x 8, saved   189
+Abbreviate "They're ";                      !    17x10, saved   124
+Abbreviate "you can ";                      !    21x 8, saved   117
+Abbreviate " to the ";                      !    71x 8, saved   417
+Abbreviate "yourself";                      !    19x 8, saved   105
+Abbreviate "old man";                       !    23x 7, saved   106
+Abbreviate "Grenhor";                       !    59x 8, saved   345
+Abbreviate "warrior";                       !    35x 7, saved   166
+Abbreviate " amulet";                       !    17x 7, saved    76
+Abbreviate " about";                        !    31x 6, saved   118
+Abbreviate "don't ";                        !    34x 7, saved   161
+Abbreviate ", but ";                        !    71x 7, saved   346
+Abbreviate "Garmon";                        !    20x 7, saved    91
+Abbreviate " your ";                        !    69x 6, saved   270
+Abbreviate "ed to ";                        !    40x 6, saved   154
+Abbreviate "branch";                        !    17x 6, saved    62
+Abbreviate " that ";                        !    88x 6, saved   346
+Abbreviate " the ";                         !   448x 5, saved  1338
+Abbreviate " you ";                         !   168x 5, saved   498
+Abbreviate "stone";                         !    39x 5, saved   111
+Abbreviate "It's ";                         !    52x 7, saved   251
+Abbreviate " down";                         !    28x 5, saved    78
+Abbreviate " from";                         !    39x 5, saved   111
+Abbreviate " and ";                         !   140x 5, saved   414
+Abbreviate "Helda";                         !    25x 6, saved    94
+Abbreviate "tower";                         !    23x 5, saved    63
+Abbreviate "thing";                         !    62x 5, saved   180
+Abbreviate "There";                         !    36x 6, saved   138
+Abbreviate "south";                         !    23x 5, saved    63
+Abbreviate " with";                         !    71x 5, saved   207
+Abbreviate " long";                         !    28x 5, saved    78
+Abbreviate " that";                         !    50x 5, saved   144
+Abbreviate " is ";                          !   101x 4, saved   196
+Abbreviate " to ";                          !   226x 4, saved   446
+Abbreviate " you";                          !    56x 4, saved   106
+Abbreviate "his ";                          !    69x 4, saved   132
+Abbreviate "You ";                          !   156x 5, saved   462
+Abbreviate "n't ";                          !    78x 5, saved   228
+Abbreviate "You'";                          !    78x 6, saved   306
+Abbreviate "have";                          !    76x 4, saved   146
+Abbreviate "ing ";                          !   132x 4, saved   258
+Abbreviate "here";                          !    86x 4, saved   166
+Abbreviate "The ";                          !   123x 5, saved   363
+Abbreviate " of ";                          !   127x 4, saved   248
+Abbreviate "tion";                          !    56x 4, saved   106
+Abbreviate " for";                          !    56x 4, saved   106
+Abbreviate "ould";                          !    59x 4, saved   112
+Abbreviate " it ";                          !    65x 4, saved   124
+Abbreviate "you'";                          !    39x 5, saved   111
+Abbreviate "like";                          !    34x 4, saved    62
+Abbreviate "look";                          !    42x 4, saved    78
+Abbreviate "ight";                          !    53x 4, saved   100
+Abbreviate "rock";                          !    36x 4, saved    66
+Abbreviate "ound";                          !    48x 4, saved    90
+Abbreviate "not ";                          !    54x 4, saved   102
+Abbreviate "ed ";                           !   109x 3, saved   106
+Abbreviate "ast";                           !    70x 3, saved    67
+Abbreviate "ve ";                           !    73x 3, saved    70
+Abbreviate "ly ";                           !    68x 3, saved    65
+Abbreviate "'s ";                           !   142x 4, saved   278
+Abbreviate "now";                           !    84x 3, saved    81
+Abbreviate ". I";                           !    35x 5, saved    99
+Abbreviate "ear";                           !    75x 3, saved    72
+Abbreviate "hat";                           !    54x 3, saved    51
+Abbreviate "ter";                           !    78x 3, saved    75
+Abbreviate "and";                           !   105x 3, saved   102
+Abbreviate " on";                           !    95x 3, saved    92
+Abbreviate ".^^";                           !    24x 6, saved    90
+Abbreviate "re ";                           !   136x 3, saved   133
+Abbreviate " in";                           !   128x 3, saved   125
+Abbreviate "ing";                           !   111x 3, saved   108
+Abbreviate "ver";                           !   102x 3, saved    99
+Abbreviate "ll ";                           !   100x 3, saved    97
+Abbreviate " a ";                           !   153x 3, saved   150
+Abbreviate " be";                           !   102x 3, saved    99
+Abbreviate "the";                           !   138x 3, saved   135
+Abbreviate "rea";                           !    62x 3, saved    59
+Abbreviate "e.";                            !    81x 3, saved    78
+Abbreviate ". ";                            !   251x 3, saved   248
+Abbreviate ", ";                            !   223x 3, saved   220
+Abbreviate ".~";                            !    61x 4, saved   116
+Abbreviate "s.";                            !    65x 3, saved    62
+
+Constant Story "The Spirit of Garmon";
+Constant Headline "^Zoran the Warrior series #1 of 2^Copyright (c) 2026 Garry Francis^https://bdb-project.itch.io^Type ABOUT for further info and credits.^^";
+
+Array UUID_ARRAY string "UUID://2f919da4-ac2d-4f06-9f8b-37bd9c11b907//";
+#Ifdef UUID_ARRAY;
+#Endif;
+
+Release 1;
+Serial "261205";!YYMMDD
+
+!Inform 6 constants
+Constant DEATH_MENTION_UNDO;
+Constant MAX_CARRIED = 10;
+Constant NO_SCORE;
+
+!PunyInform constants
+Constant CUSTOM_ABBREVIATIONS;
+Constant OPTIONAL_EXTENDED_METAVERBS;
+Constant OPTIONAL_EXTENDED_VERBSET;
+Constant OPTIONAL_FULL_DIRECTIONS;
+Constant OPTIONAL_PROVIDE_UNDO;
+Constant RUNTIME_ERRORS 0;!0 for release, 2 for debug
+
+!PunyInform static messages
+Constant MSG_ATTACK_DEFAULT "For a warrior, violence is always the answer, but not here and not now.";
+Constant MSG_COMMENT_NO_TRANSCRIPT "Comment recorded. Use SCRIPT ON to save future comments in a transcript.^";
+Constant MSG_COMMENT_TRANSCRIPT "Comment recorded.^";
+Constant MSG_JUMP "You're a warrior, not a grasshopper.";
+Constant MSG_PARSER_NO_INPUT "You need to enter a command.";
+Constant MSG_PARSER_UNKNOWN_VERB "That's not a verb I recognise.";
+Constant MSG_SORRY_DEFAULT "Oh, don't apologise.";
+Constant MSG_SWING_DEFAULT "There's nothing to swing on here.";
+Constant MSG_THROW_ANIMATE "Save your energy.";
+Constant MSG_THROW_DEFAULT "Save your energy.";
+Constant MSG_WAIT_DEFAULT "Time passes...";
+
+!PunyInform dynamic messages
+Constant MSG_CLOSE_NOT_OPEN 1000;
+Constant MSG_LOCK_ALREADY_LOCKED 1001;
+Constant MSG_LOCK_CLOSE_FIRST 1002;
+Constant MSG_LOCK_KEY_DOESNT_FIT 1003;
+Constant MSG_UNLOCK_ALREADY_UNLOCKED 1004;
+Constant MSG_UNLOCK_KEY_DOESNT_FIT 1005;
+
+!Game-specific constants
+Constant AS_THERE_ARE_MULTIPLE_CHARACTERS_HERE "As there are multiple characters here, you'll have to specify who to ";
+Constant BEAR_IS_NOT_LIKELY_TO "The bear is not likely to ";
+Constant BUT_IT_RESISTS_ONSLAUGHT ", but it resists the onslaught.";
+Constant CANT_SEE_BOTTOM "No way! You can't even see the bottom.";
+Constant DONT_WASTE_TIME_HES_DEAD "Don't waste your time. He's dead.";
+Constant EYES_GO_BLURRY_AND_YOU_PASS_OUT " eyes go blurry and you pass out.";
+Constant JUMPING_WOULD_BE_FATAL "Jumping into the chasm would surely be fatal.";
+Constant LEAD_WAY_AND_ILL_FOLLOW " lead the way and I'll follow you.~";
+Constant PUT_SOMETHING_WARM_ON "Put something warm on or you'll freeze to death.";
+Constant STONE_BLOCK_IS_HALF_BURIED_IN_SNOW "The stone block is half buried in the snow.";
+Constant THICK_FOLIAGE_BLOCKS_SUN "The thick foliage blocks out the sun.";
+Constant TRY_BLOWING_ON_COALS "Try blowing on the coals.";
+Constant UPPER_PART_OF_ROCKS_FORM_DEPRESSION "The upper part of the rocks form a bowl-like depression in the shadow of the tallest rock.";
+Constant YOU_DONT_HAVE_ANYTHING_SHARP_ENOUGH "You don't have anything sharp enough.";
+Constant YOU_DONT_HAVE_ANYTHING_SUITABLE "You don't have anything suitable ";
+Constant YOU_HAVENT_BEEN_EAST_YET "You haven't been east yet.";
+Constant YOU_SUSPECT_HES_BLUFFING " You suspect that he's bluffing.";
+Constant YOU_TAKE_AN_ALMIGHTY_SWING "You take an almighty swing ";
+Constant YOU_THINK_BETTER_OF_IT "You're just about to give it an almighty whack with your hand and think better of it. That could result in some broken bones.";
+
+!Replaced actions
+Replace _UpdateDarkness;
+Replace ImplicitGrabIfNotHeld;
+Replace GoSub; !Delete if diagonal directions are used
+Replace LockSub;
+Replace UnlockSub;
+
+Include "globals.h";
+
+!Game-specific variables
+
+!========================================
+! Entry point routines
+!========================================
+[ DeathMessage;
+  if (deadflag == 3)
+    print "You have failed";
+];
+
+[ InScope person i;
+  if (person == player && location == thedark)
+    objectloop(i in parent(player))
+      if (i has moved)
+        PlaceInScope(i);
+  rfalse;
+];
+
+[ LibraryMessages p_msg p_arg_1 p_arg_2;
+  switch (p_msg)
+  {
+    MSG_CLOSE_NOT_OPEN:
+      print_ret (CTheyreOrIts)noun, " already closed.";
+    MSG_LOCK_ALREADY_LOCKED:
+      print_ret (CTheyreOrIts)noun, " already locked.";
+    MSG_LOCK_CLOSE_FIRST:
+      "You'll have to close ", (ItOrThem)noun, " first.";
+    MSG_LOCK_KEY_DOESNT_FIT:
+      print_ret (The)second, " ", (DoOrDoes)second, "n't fit the lock.";
+    MSG_UNLOCK_ALREADY_UNLOCKED:
+      print_ret (CTheyreOrIts)noun, " already unlocked.";
+    MSG_UNLOCK_KEY_DOESNT_FIT:
+      print_ret (The)second, " ", (DoOrDoes)second, "n't fit the lock.";
+  }
+  p_arg_1 = p_arg_2;
+];
+
+[ NewRoom;
+  if (helda has moved)
+  {
+    move helda to location;
+    print "Helda follows you.^^";
+    rfalse;
+  }
+];
+
+Include "puny.h";
+
+!========================================
+! Initialisation
+!========================================
+[ Initialise;
+  location = room01;
+  lookmode = 2;
+  move rations to player;
+  move boots to player;
+  no_implicit_actions = true;
+  player.description = "You are Zoran the Warrior.";
+  "^In the inhospitable northern mountains lived a tribe of warriors that no one dared to challenge. Garmon was one of these warriors.^^Garmon was madly in love with the beautiful Helda, a girl from his village, and the two spent many happy days together. While planning their wedding, a stranger came to the village from the distant lands of the west. This stranger provoked Garmon's wrath by threatening to take his beloved Helda. Garmon ordered the stranger to leave the village, but the young warrior didn't know that the stranger was the feared and hated Grenhor, Prince of Evil, terror of all the peoples of the west.^^When Grenhor refused to leave without Helda, Garmon challenged him to a duel. Despite Garmon's combat prowess, he couldn't foresee the evil forces that Grenhor would unleash and the young warrior was turned into stone.^^After disabling Garmon, Grenhor kidnapped Helda and dragged her away to the lands of the west. There, he enslaved her with a spell so that she couldn't escape.^^Though embedded in stone, the spirit of Garmon cried out for revenge. In a dream, he spoke to you, a young man known in your village as Zoran the Warrior. You and Garmon had trained together in the art of combat and became great friends. You felt your friend's anguish and left the village to seek the evil Grenhor.^^Terrible dangers awaited you, but if you could kill Grenhor, you knew that his spells would likely be broken and Helda could be rejoined with her beloved Garmon.^";
+];
+
+!========================================
+! Inventory
+!========================================
+!----------------------------------------
+! Rations
+!----------------------------------------
+Object rations "rations"
+with
+  article "some",
+  name 'rations' 'food' 'dried' 'meat' 'rye' 'bread' 'berries',
+  description "After a long journey, this is the last of your rations - some dried meat, rye bread and a few berries.",
+  before
+  [;
+    Eat:
+      "You're not hungry at the moment. As this is the last of your rations, you'd be better off saving them for later.";
+    Smell:
+      "The bland smell of the meat and bread is overcome by the sweet smell of the berries.";
+  ],
+has edible pluralname;
+
+!----------------------------------------
+! Fur boots
+!----------------------------------------
+Object boots "fur boots"
+with
+  parse_name
+  [ nw i flag;
+    nw = NextWord();
+    while (nw == 'fur' or 'boots')
+    {
+      i++;
+      if (nw == 'fur' && TestScope(pelt))
+        flag++;
+      nw = NextWord();
+    }
+    if (i == flag)
+      return 0;
+    return i;
+  ],
+  description "They keep your feet warm in this cold weather.",
+  before
+  [;
+    Disrobe:
+      "Your boots protect your feet from the cold, so don't take them off.";
+  ],
+has clothing pluralname worn;
+
+!========================================
+! Room 1: Vast Valley
+!========================================
+Object room01 "Vast Valley"
+with
+  description
+  [;
+    if (self hasnt visited)
+      print "You've travelled a long way, but you feel like your destination must be close.^^";
+    "You're surrounded by a vast valley with a small hut to the north. The vegetation of the valley thins out towards the east, making it easy to travel that way. To the south, a group of tall rocks rise towards the sky like monoliths.";
+  ],
+  n_to room02,
+  s_to room03,
+  e_to room07,
+  in_to room02,
+  before
+  [;
+    Hint:
+      if (room02 hasnt visited)
+        "Try entering the hut.";
+      if (room03 hasnt visited)
+        "Try exploring the tall rocks to the south.";
+      if (room07 hasnt visited)
+        print_ret (string)YOU_HAVENT_BEEN_EAST_YET;
+  ],
+has light;
+
+!----------------------------------------
+! Valley
+!----------------------------------------
+Object "valley" room01
+with
+  name 'vast' 'valley',
+  description "The valley surrounds you on all sides, except the east. You can also get closer to the rocks to the south, but you can't see what's beyond them.",
+has scenery;
+
+!----------------------------------------
+! Hut (floating object)
+!----------------------------------------
+Object "hut"
+with
+  name 'hut' 'small' 'simple' 'woven' 'sticks' 'daubed' 'with' 'mud',
+  description
+  [;
+    print "It's a simple hut made from woven sticks daubed with mud to keep out the cold";
+    if (self in room02)
+      print ", but it's not doing a very good job, as it's still cold inside";
+    ".";
+  ],
+  before
+  [;
+    Enter:
+      if (self in room01)
+        <<Go FAKE_N_OBJ>>;
+    Exit:
+      if (self in room02)
+        <<Go FAKE_S_OBJ>>;
+  ],
+  found_in room01 room02,
+has scenery;
+
+!----------------------------------------
+! Vegetation
+!----------------------------------------
+Object "vegetation" room01
+with
+  name 'vegetation' 'thick',
+  description "The vegetation in the valley is quite thick, but it thins out towards the east.",
+has scenery;
+
+!----------------------------------------
+! Tall rocks (floating object)
+!----------------------------------------
+Object "tall rocks"
+with
+  name 'rock' 'rocks' 'foot' 'base' 'group' 'of' 'tall' 'monolith' 'monoliths' 'rounded' 'tops',
+  description
+  [;
+    print "The rocks rise towards the sky like giants. ";
+    if (self in room03)
+      "The base of the rocks is surrounded by dry grass.";
+    else
+      "If you get closer, you might be able to climb them.";
+  ],
+  before
+  [;
+    Climb:
+      if (self in room03)
+        <<Go FAKE_U_OBJ>>;
+      else
+         "You'll have to get closer.";
+  ],
+  found_in room01 room03 room10,
+has pluralname scenery;
+
+!========================================
+! Room 2: Inside Hut
+!========================================
+Object room02 "Inside Hut"
+with
+  description "You find yourself in a simple hut. Sunlight filters in through a thatched grass roof, but it's cold and you don't know how anyone could live in such uncomfortable conditions. The exit is to the south.",
+  s_to room01,
+  out_to room01,
+  before
+  [;
+    Hint:
+      if (old_man hasnt general)
+        "Try talking to the old man.";
+      if (rations notin old_man)
+        "The old man looks hungry.";
+      "Try asking the old man about things. He's very knowledgeable. Start with the things you know, like Grenhor, Garmon and Helda, and ask him about anything else he mentions that seems relevant. Come back later and ask him about any other things you discover.";
+    Smell:
+      if (noun == nothing)
+        "It smells a bit musty in here. You can't tell if it's from the hut or the old man.";
+  ],
+has light;
+
+!----------------------------------------
+! Thatched grass roof
+!----------------------------------------
+Object "roof" room02
+with
+  name 'sunlight' 'thatched' 'grass' 'roof' 'thin' 'gaps',
+  description "The sunlight shines in through thin gaps in the thatched grass roof, which means the water must also get in when it's raining.",
+has scenery;
+
+!----------------------------------------
+! Old man
+!----------------------------------------
+Object old_man "old man" room02
+with
+  article "an",
+  name 'old' 'man' 'custodian' 'guardian',
+  description "He's an old man with a long white beard. His face is wrinkled, yet he looks very wise. He's rugged up in animal skins to keep him warm and he wears an animal skin cap with ear flaps that cover his ears, which is probably a good place for ear flaps to cover.",
+  life
+  [;
+    Answer:
+      "~I didn't ask you a question. Or did I? I sometimes forget.~";
+    Ask:
+      if (rations notin self)
+        "~I'm hungry. A man can't answer questions on an empty stomach. Do you have any food?~";
+      wn = consult_from;
+      switch (NextWord())
+      {
+        'amulet':
+          "~An amulet shields the wearer from danger or negative energies. I know of only one in these parts and Grenhor knows of it too, so he locked it up in a stone block on top of the mountain. You'll need a magical weapon to split it open to get to the amulet.~";
+        'bear':
+          "~A bear took over my home in the cave south of the monoliths. Is that the one you mean?~";
+        'castle', 'tower':
+          "~Grenhor's castle is beyond the mountains to the east, but there are no paths leading there.~";
+        'cave':
+          "~If you mean the cave south of the monoliths, that used to be my home until a bear took it over.~";
+        'custodian', 'guardian':
+          "~That's me. It's my job to guard the tomb.~ He pauses for a moment and his brow wrinkles. ~Er, forget I said that, there is no tomb.~";
+        'food', 'rations':
+          "~Those rations were good. Do you have any more?~";
+        'garmon':
+          if (self hasnt general)
+            "~I don't know any Garmon.~ You explain that he was a good friend who was turned to stone by Grenhor. ~Hmm, the only way to break that spell would be to kill Grenhor, but you'll need Valascar to do that.~";
+          else
+            "~Yes, you told me about him.~";
+        'grenhor', 'prince', 'evil':
+          "~Grenhor is evil. He even calls himself the Prince of Evil. Keep away from him.~ You explain that you intend to kill him. The old man stares at you in disbelief. ~Then you're either very brave or very foolish. You can't defeat Grenhor with ordinary weapons. You'll need the legendary sword to kill him and an amulet to protect yourself from his magic.~";
+        'helda':
+          if (self hasnt general)
+            "~I don't know any Helda.~ You explain that she was kidnapped by Grenhor. ~Oh, the poor girl.~";
+          else
+            "~That's the girl that was kidnapped, correct? If Grenhor kidnapped her, then he may have placed her under a spell. If that's the case, then you'll have to kill Grenhor to break the spell. That's the only way to save her.~";
+        'him', 'himself', 'old', 'man':
+          "~I'm the custodian of the, er... I can't tell you what I'm the custodian of, but I'm the custodian of it.~";
+        'hut':
+          "~It's the best I could scrape together. I used to live in the cave south of the monoliths, but I got home one day and found that a bear had taken up residence. Now, I'm no fool. I know not to argue with a bear, so here I am.~";
+        'legendary', 'magical', 'sword', 'weapon':
+          "~There's a legendary sword named Valascar. It's said to have been crafted by the gods and imbued with magic so that it can slice through any living thing. It's also said that it can slice through any solid object imbued with magic as easily as if it was made from butter.~";
+        'magic':
+          "~Magic is common in these parts. It can be used for good or it can be used for evil. Grenhor uses it for evil, so keep away from him.~";
+        'me', 'myself', 'self':
+          "~If you don't know anything about yourself, then I'm afraid I can't help you.~";
+        'monolith', 'monoliths':
+          "~The monoliths are just south of here.~";
+        'mountain', 'mountains':
+          "~The mountains are to the east of here, but make sure you wear something warm, as they're covered in snow at this time of year.~";
+        'stone', 'block':
+          "~You'll find the stone block at the top of the mountain, but you'll need Valascar to split it open.~";
+        'tomb':
+          "~How do you know about the tomb? I'm the guardian of the tomb and no one is supposed to go there.~";
+        'trapdoor':
+          "~I don't know of any trapdoor around here. And the one I don't know about can only be unlocked with the key hidden atop the monolith.~";
+        'valascar':
+          "~Valascar is a magical sword. You'll need it if you expect to kill Grenhor.~";
+        'warrior':
+          "~There are many warriors in this region, but the biggest and meanest is probably the one in the mountains. They say he is invincible and it's rumoured that he works for Grenhor.~";
+        'zoran':
+          print "~I don't know any Zoran. Although I once knew a pig named Zoran.~";
+          if (self has general)
+            print " He pauses to think for a moment. ~Oh, wait, that's you isn't it? You told me when you introduced yourself. So sorry, my memory's not what it used to be.~";
+          "";
+        default:
+          "~You sure do ask a lot of questions. I don't get many visitors, so ask me about something else.~";
+      }
+    Attack, ThrowAt:
+      "You're a warrior, not a murderer. The old man has done you no harm, so you should do him no harm.";
+    Give:
+      if (noun == rations)
+      {
+        move rations to self;
+        "The old man is very grateful. He scoffs down the rations and gives out a loud BURP. ~Excuse me~, he says. ~Where's my manners? Now, what did you want to know about?~";
+      }
+      if (noun == amulet or axe or key or sword or torch or urn)
+        <<Show noun self>>;
+      "~I can't eat that. Do you have any food?~";
+    Kiss:
+      "~Whoah, ease off stranger. I hardly know you.~";
+    Show:
+      if (noun == amulet)
+        "The old man examines the amulet and declares, ~You've found the amulet! Good lad. This will protect you from Grenhor's magic.~";
+      if (noun == axe or key or torch or urn)
+        "The old man looks at ", (the)noun, " in astonishment. ~Where did you get that? Put it back where you found it!~";
+      if (noun == rations)
+        "The old man's eyes light up. ~If you don't want that food, I'd be happy to take it off your hands for you.~";
+      if (noun == sword)
+      {
+        give sword proper;
+        "The old man looks carefully at the sword. ~That's Valascar. See? It's engraved on the hilt.~";
+      }
+      "~I'm not interested in anything that's not edible.~";
+    Talk:
+      if (self has general)
+        "~I'm afraid I'm not very good at chit chat, but if you want to know about something specific, just ask me about it.~";
+      give self general;
+      "You introduce yourself to the old man and tell him the story of Grenhor visiting your village, turning Garmon to stone and kidnapping Helda. The old man looks both intrigued and concerned. ~Grenhor is very dangerous. You'll need to kill him to break the spell. If you want to know more about him, just ask. In fact, I can probably tell you more about anything you need to know.~";
+    Tell:
+      wn = consult_from;
+      switch (NextWord())
+      {
+        'bear':
+          if (bear hasnt general)
+            "~Yes, I know about the bear. It stole my home and I'm not young enough to face a bear that's twice my size.~";
+          else
+            "You tell the old man that you've slain the bear. ~Oh, that's good news. I can move back to my cave when I'm feeling a bit fitter.~";
+        'warrior':
+          if (warrior hasnt general)
+            "~It's rumoured that he works for Grenhor, so be careful of him.~";
+          else
+            "You tell the old man that you've slain the warrior. ~Well done, lad! That's one of Grenhor's minions that we won't have to worry about any more.~";
+        default:
+          "~Really, that's interesting~, says the old man with a yawn.";
+      }
+    Thank:
+      "The old man says, ~You're welcome.~";
+    Wake:
+      "He's already wide awake.";
+  ],
+  orders
+  [;
+    "You can't order the old man about.";
+  ],
+  before
+  [;
+    Search, Take, Touch:
+      "~Oi, keep your hands to yourself!~";
+  ],
+has animate;
+
+!----------------------------------------
+! Old man's features
+!----------------------------------------
+Object "features" room02
+with
+  name 'long' 'white' 'beard' 'wrinkled' 'face' 'wrinkles' 'animal' 'skin' 'skins' 'cap' 'hat' 'ear' 'ears' 'flap' 'flaps',
+  description "The old man's clothing and features aren't important.",
+has scenery;
+
+!========================================
+! Room 3: Foot of Group of Rocks
+!========================================
+Object room03 "Foot of Group of Rocks"
+with
+  description "You've reached the foot of a group of rocks with rounded tops. Their presence in this non-rocky terrain and the way they lean against one another gives the impression that this is the work of man, but only a giant or a wizard could have lifted these rocks and arranged them in that way. The base of the rocks is surrounded by tufts of dry grass. You can either climb up the rocks or follow the valley to the north or south.",
+  n_to room01,
+  s_to room10,
+  u_to room04,
+  before
+  [;
+    Hint:
+      if (room04 hasnt visited)
+        "Try climbing the rocks.";
+      if (torch hasnt light && grass in nothing)
+        "The dry grass looks flammable if you need to start a fire.";
+  ],
+has light;
+
+!----------------------------------------
+! Valley
+!----------------------------------------
+Object "valley" room03
+with
+  name 'valley',
+  description "This part of the valley is blocked by a group of rocks, but it continues to the north and south.",
+has scenery;
+
+!----------------------------------------
+! Bulk grass
+!----------------------------------------
+Object bulk_grass "grass"room03
+with
+  article "some",
+  name 'tufts' 'of' 'dry' 'grass',
+  parse_name
+  [;
+    if (TestScope(grass))
+      return 0;
+    else
+      return -1;
+  ],
+  description "The grass looks flammable, as it's very dry.",
+  before
+  [;
+    Burn:
+      if (torch in player && torch has light)
+        "Don't be silly. That could start a forest fire! If you want to start a fire, get some of the dry grass and light it in a safe place.";
+    Take:
+      if (grass notin nothing)
+        "You've already taken some. Come back later if you need more.";
+      move grass to player;
+      update_moved = true;
+      PronounNotice(grass);
+      "You pluck out some tufts of the dry grass.";
+  ],
+has scenery;
+
+!----------------------------------------
+! Grass
+!----------------------------------------
+Object grass "dry grass"
+with
+  article "some",
+  name 'tufts' 'of' 'dry' 'grass',
+  description "It's the tufts of dry grass that you plucked out of the ground earlier. It looks very dry.",
+  before
+  [;
+    Burn:
+      if (self in player)
+        "Are you trying to burn yourself to a crisp?";
+      if (self notin campfire)
+        "It's not safe to start a fire out in the open. Put it in a fireplace.";
+      print_ret (string)TRY_BLOWING_ON_COALS;
+    Insert, PutOn, ThrowAt:
+      if (second == coals or fire)
+        <<PutOn self campfire>>;
+  ],
+has;
+
+!========================================
+! Room 4: Depression in Group of Rocks
+!========================================
+Object room04 "Depression in Group of Rocks"
+with
+  description
+  [;
+    print (string)UPPER_PART_OF_ROCKS_FORM_DEPRESSION, " You can climb further up that rock or climb back down to the foot of the rocks below. The middle of the depression ";
+    if (trapdoor has absent)
+      "echoes like a drum when you walk on it.";
+    print "houses a trapdoor";
+    if (trapdoor has open)
+      print " that leads in to the darkness below the depression";
+    ".";
+  ],
+  u_to room05,
+  d_to room03,
+  in_to
+  [;
+    if (trapdoor in self)
+      return trapdoor;
+  ],
+  before
+  [;
+    Hint:
+      if (trapdoor has absent)
+        "The depression echoes like a drum. Why would that be?";
+      if (room05 hasnt visited)
+        "The tallest rock points towards the gods. Perhaps it's trying to tell you something.";
+      if (trapdoor has locked)
+        "You'll need a key to unlock that trapdoor.";
+      if (trapdoor hasnt open)
+        "Open the trapdoor.";
+      if (room06 hasnt visited)
+        "Enter the trapdoor (or go IN) to see what's down there.";
+    Jump:
+      if (trapdoor has absent)
+        "You jump on the spot, but it isn't fruitless. You hear a hollow sound beneath your feet, like when you beat on a drum.";
+  ],
+has light;
+
+!----------------------------------------
+! Group of rocks
+!----------------------------------------
+Object "group of rocks" room04
+with
+  name 'upper' 'part' 'of' 'group' 'rocks',
+  description UPPER_PART_OF_ROCKS_FORM_DEPRESSION,
+  before
+  [;
+    Climb:
+      "Up or down?";
+  ],
+has scenery;
+
+!----------------------------------------
+! Tallest rock (floating object)
+!----------------------------------------
+Object "rock"
+with
+  name 'tallest' 'rock' 'top' 'of' 'monolith' 'middle' 'finger',
+  description "The rocks are like the knuckles of the folded fingers of a giant hand with the middle finger, represented by the tallest rock, extended in a rude gesture towards the gods.",
+  before
+  [;
+    Climb:
+      if (self in room04)
+        <<Go FAKE_U_OBJ>>;
+      else
+        <<Go FAKE_D_OBJ>>;
+  ],
+  found_in room04 room05,
+has scenery;
+
+!----------------------------------------
+! Depression
+!----------------------------------------
+Object "depression" room04
+with
+  name 'depression' 'middle' 'of' 'bowl-like' 'bowl' 'like' 'hollow' 'shadow' 'shallow',
+  description
+  [;
+    print "The depression is hard to see clearly, as it's hidden in the shadow of the tallest rock.";
+    if (trapdoor has absent)
+    {
+      give trapdoor ~absent;
+      MoveFloatingObjects();
+      print " When you clear some of the rocks away from the depression, you reveal a trapdoor leading to who knows where.";
+    }
+    "";
+  ],
+  before
+  [;
+    Search:
+      <<Examine self>>;
+  ],
+has scenery;
+
+!----------------------------------------
+! Heavy trapdoor (floating object)
+!----------------------------------------
+Object trapdoor "heavy trapdoor"
+with
+  name 'heavy' 'timber' 'trapdoor' 'trap' 'door',
+  description
+  [;
+    print "It's a heavy timber trapdoor that's badly weathered and covered in dirt. It's currently ";
+    if (self hasnt open)
+      "closed.";
+    print "open and leads ";
+    if (self in room06)
+      "out of the tomb.";
+    print "in to ";
+    if (room06 hasnt visited)
+      "who knows where.";
+    else
+      "an ancient tomb.";
+  ],
+  door_dir
+  [;
+    if (self in room04)
+      return in_to;
+    else
+      return out_to;
+  ],
+  door_to
+  [;
+    if (self in room04)
+      return room06;
+    else
+      return room04;
+  ],
+  before
+  [;
+    Close:
+      if (self in room06)
+        "You'd better not. You don't want to get trapped in here.";
+    Lock:
+      if (self in room06)
+        "You can't lock it from this side.";
+  ],
+  with_key key,
+  found_in room04 room06,
+has absent door lockable locked openable scenery;
+
+!========================================
+! Room 5: Top of Tallest Monolith
+!========================================
+Object room05 "Top of Tallest Monolith"
+with
+  description "You've managed to climb to the top of the tallest monolith. From here, you can admire the entire valley around you. In the distance towards the east, the snow-capped peaks of high mountains look both cold and majestic. When you've finished sight-seeing, you can climb back down the monolith.",
+  d_to room04,
+  before
+  [;
+    Hint:
+      if (key hasnt moved)
+        "Now why would anyone hide a key up here?";
+      if (trapdoor has absent)
+        "Maybe the key you found here is needed nearby.";
+  ],
+has light;
+
+!----------------------------------------
+! Valley
+!----------------------------------------
+Object "valley" room05
+with
+  name 'valley' 'entire',
+  description "From this vantage point, you can see that the valley extends to the north and south.",
+has scenery;
+
+!----------------------------------------
+! Mountains
+!----------------------------------------
+Object "mountains" room05
+with
+  name 'mountain' 'mountains' 'snow-capped' 'snow' 'capped' 'peaks' 'of' 'high',
+  description "Your instinct tells you that your objective lies beyond those mountains.",
+has pluralname scenery;
+
+!----------------------------------------
+! Bronze key
+!----------------------------------------
+Object key "bronze key" room05
+with
+  name 'large' 'bronze' 'key',
+  description "It's a large bronze key that's lost its lustre from being out in the elements.",
+has;
+
+!========================================
+! Room 6: Ancient Tomb
+!========================================
+Object room06 "Ancient Tomb"
+with
+  description "You've descended into a dark cavity which turns out to be an ancient tomb. The light that shines through the opening above, reveals the remains of a warrior sitting on a stone throne. Everything is covered in dust and cobwebs. When you've finished exploring, you can climb back out through the trapdoor.",
+  u_to trapdoor,
+  out_to trapdoor,
+  before
+  [;
+    Hint:
+      if (torch in nothing)
+        "Tombs are renowned for hiding things, so examine it carefully.";
+      if (urn in nothing)
+        "There's more to be found in the tomb.";
+      if (axe in nothing)
+        "Warriors carry weapons, so examine him carefully.";
+    Smell:
+      if (noun == nothing)
+        "It smells dusty in here.";
+  ],
+has light;
+
+!----------------------------------------
+! Tomb
+!----------------------------------------
+Object "tomb" room06
+with
+  name 'ancient' 'tomb' 'dark' 'cavity',
+  description
+  [;
+    print "The tomb is full of dust and cobwebs, indicating that no one has been here for a long, long time. This may be due to respect for the dead warrior, or perhaps fear of his ghost. ";
+    if (torch in nothing)
+    {
+      move torch to location;
+      "As you look through the dusty remains, you find a torch. You wonder what else is to be found here.";
+    }
+    if (urn in nothing)
+    {
+      move urn to location;
+      "When you clear the cobwebs, you find an urn.";
+    }
+    "You don't find anything else of interest.";
+  ],
+  before
+  [;
+    Search:
+      <<Examine self>>;
+  ],
+has scenery;
+
+!----------------------------------------
+! Dust and cobwebs
+!----------------------------------------
+Object "dust and cobwebs" room06
+with
+  name 'dust' 'cobweb' 'cobwebs',
+  description
+  [;
+    print "The dust and cobwebs cover everything.";
+    if (urn in nothing)
+      print " Examining or searching the tomb may reveal more.";
+    "";
+  ],
+  before
+  [;
+    Blow:
+      "You blow a cloud of dust into the air. This causes you to start coughing until it gradually settles down again.";
+    Rub:
+      "This is not the time or the place for spring cleaning.";
+    Search:
+      <<Examine self>>;
+  ],
+has scenery;
+
+!----------------------------------------
+! Light from opening
+!----------------------------------------
+Object "light" room06
+with
+  name 'light' 'sun' 'sunlight' 'opening',
+  description "The light shines through the open trapdoor.",
+has scenery;
+
+!----------------------------------------
+! Stone throne
+!----------------------------------------
+Object "throne" room06
+with
+  name 'throne' 'massive' 'stone' 'arm' 'rests',
+  description "It's a massive stone throne that may well have been hewn from the bare rock inside the tomb. The remains of the ancient warrior are comfortably seated on the throne with his arms keeping him balanced on the arm rests.",
+  before
+  [;
+    Enter, Receive:
+      "It seems to be occupied by the remains of the warrior.";
+  ],
+has scenery;
+
+!----------------------------------------
+! Warrior
+!----------------------------------------
+Object "warrior" room06
+with
+  name 'warrior' 'dusty' 'remains' 'of' 'eyeballs' 'skin' 'hair' 'fleshy' 'parts' 'mummified' 'corpse' 'body',
+  description
+  [;
+    print "The eyeballs and the fleshy parts of the warrior have been eaten away by insects, the skin is dry and leathery, but the hair is still intact.";
+    if (axe in nothing)
+    {
+      move axe to location;
+      print " You see that he's got a battle axe, a sure sign that he was a warrior.";
+    }
+    "";
+  ],
+  life
+  [;
+    Attack, ThrowAt:
+      <<Touch self>>;
+    default:
+      "A mummified corpse is not likely to respond to you.";
+  ],
+  before
+  [;
+    Cut, Pull, Push, Take, Touch, Turn:
+      "You dare not disturb the remains of the ancient warrior for fear that his ghost will haunt you 'til your dying days.";
+    Search:
+      <<Examine self>>;
+  ],
+has animate scenery;
+
+!----------------------------------------
+! Battle axe
+!----------------------------------------
+Object axe "battle axe"
+with
+  name 'battle' 'axe' 'double-edged' 'double' 'edged' 'sharp' 'curved' 'blade' 'blades' 'lethal' 'weapon',
+  description "This is a double-edged battle axe with sharp curved blades. It's a lethal weapon in the hands of a skilled warrior.",
+  before
+  [;
+    Wave:
+      "You wave the battle axe around like a lunatic, but no one is impressed by your antics.";
+  ],
+has;
+
+!----------------------------------------
+! Torch
+!----------------------------------------
+Object torch "torch"
+with
+  short_name
+  [;
+    if (self has light)
+      print "lit ";
+    rfalse;
+  ],
+  parse_name
+  [ nw i;
+    nw = NextWord();
+    while (nw == 'iron' or 'torch' or 'wooden' or 'handle' || (nw == 'lit' && self has light))
+    {
+      i++;
+      nw = NextWord();
+    }
+    return i;
+  ],
+  invent
+  [;
+    if (inventory_stage == 2)
+      rtrue;
+  ],
+  description
+  [;
+    print "It's an iron torch with a wooden handle. It's ";
+    if (self hasnt light)
+      print "not ";
+    "currently lit.";
+  ],
+  before
+  [;
+    Burn:
+      if (self has light)
+        "It's already lit.";
+      if (second == nothing && TestScope(fire))
+      {
+        print "(with the fire)^";
+        second = fire;
+      }
+      if (second == nothing)
+        "You can't see anything to light the torch with.";
+      if (second ~= fire)
+        "You can't light the torch with ", (a)second, ".";
+      give self light;
+      "You dip the torch into the fire and it quickly catches light. This should last quite a while.";
+    Extinguish:
+      if (self hasnt light)
+        "It's not lit.";
+      give self ~light;
+      "You wave the torch about until it's eventually extinguished.";
+    Insert, PutOn:
+      if (second == campfire or fire && fire in campfire)
+        <<Burn self fire>>;
+  ],
+has;
+
+!----------------------------------------
+! Urn
+!----------------------------------------
+Object urn "urn"
+with
+  article "an",
+  name 'urn' 'small' 'funerary',
+  description
+  [;
+    print "It's a small funerary urn";
+    if (self hasnt open)
+      print " that's sealed by a lid";
+    print ". ";
+    <<Search self>>;
+  ],
+  invent
+  [;
+    if (inventory_stage == 2 && (self hasnt open || child(self) == 0))
+      rtrue;
+  ],
+  before
+  [;
+    Close:
+      if (self hasnt open)
+        "It's already closed.";
+      if (~~TestScope(lid))
+        "You can't find the lid.";
+      if (lid notin player)
+        print "(first taking the lid)^";
+      give lid scenery;
+      move lid to urn;
+    Open:
+      if (self has open)
+        "It's already open.";
+      give lid ~scenery;
+      move lid to player;
+      update_moved = true;
+    Receive:
+      if (noun == lid)
+        <<Close self>>;
+      if (noun ~= ashes)
+        "As it's a funerary urn, the only thing you should put in it is the ashes of a deceased person.";
+  ],
+  after
+  [;
+    Close:
+      "You put the lid back on the urn.";
+    Open:
+      print "You take the lid off the urn, revealing ";
+      if (~~PrintContents(0, self))
+        print "nothing";
+      ".";
+  ],
+  add_to_scope
+  [;
+    if (self hasnt open)
+      PlaceInScope(lid);
+  ],
+has container openable;
+
+!----------------------------------------
+! Lid
+!----------------------------------------
+Object lid "lid"
+with
+  name 'lid',
+  description
+  [;
+    print "It's the lid ";
+    if (self has scenery)
+      print "that seals";
+    else
+      print "off";
+    " the urn.";
+  ],
+  before
+  [;
+    Insert, PutOn:
+      if (second == urn)
+        <<Close urn>>;
+    Take:
+      if (self has scenery)
+        <<Open urn>>;
+  ],
+has scenery;
+
+!----------------------------------------
+! Ashes
+!----------------------------------------
+Object ashes "ashes" urn
+with
+  name 'ashes',
+  description "They're the ashes of some dead dude.",
+  before
+  [;
+    Take:
+      "You'd better leave them in the urn or the slightest wind will blow them in your eyes and blind you.";
+    ThrowAt:
+      if (second == nothing && warrior in location)
+      {
+        print "(at the warrior)^";
+        second = warrior;
+      }
+      if (second ~= warrior)
+        rfalse;
+      move self to limbo;
+      warrior.blinded = true;
+      "You take the ashes out of the urn and throw them into the warrior's face. He's temporarily blinded and roars in anger.";
+  ],
+has pluralname;
+
+!========================================
+! Room 7: Treeless Area
+!========================================
+Object room07 "Treeless Area"
+with
+  description "You've reached a rugged area that leads towards an imposing mountain range to the south. This area is treeless, but it becomes more fertile in the vast valley to the west and a small forest to the north.",
+  n_to room08,
+  s_to room09,
+  w_to room01,
+  before
+  [;
+    Hint:
+      if (room08 hasnt visited)
+        "You haven't been north yet.";
+      if (room09 hasnt visited)
+        "You haven't been south yet.";
+  ],
+has light;
+
+!----------------------------------------
+! Treeless area
+!----------------------------------------
+Object "treeless area" room07
+with
+  name 'treeless' 'area' 'rugged' 'barren' 'terrain' 'clearing',
+  description "The trees to the north and west give way to rugged terrain as the mountains loom to the south.",
+has scenery;
+
+!----------------------------------------
+! Mountain range
+!----------------------------------------
+Object "mountain range" room07
+with
+  name 'mountain' 'mountains' 'range',
+  description "The snow-capped mountains to the south make further progress difficult, but not impossible.",
+has scenery;
+
+!----------------------------------------
+! Forest (floating object)
+!----------------------------------------
+Object "forest"
+with
+  name 'small' 'forest' 'thick' 'foliage',
+  description
+  [;
+    print "The thick foliage of the forest is a stark contrast to the treeless area ";
+    if (self in room07)
+      "where you now stand.";
+    else
+      "to the south.";
+  ],
+  before
+  [;
+    Enter:
+      if (self in room07)
+        <<Go FAKE_N_OBJ>>;
+    Exit:
+      if (self in room08)
+        <<Go FAKE_S_OBJ>>;
+  ],
+  found_in room07 room08,
+has scenery;
+
+!========================================
+! Room 8: Small Forest
+!========================================
+Object room08 "Small Forest"
+with
+  description "You've entered a small forest that borders a treeless area to the south. The cold light of the winter sun cannot pass through the thick foliage of the trees and the dim light gives the trunks a ghostly, almost threatening, air as if the entire forest were wrapped in a dark curse.",
+  s_to room07,
+  before
+  [;
+    Hint:
+      if (branch has static)
+        "That branch would make a useful tool, but you'll need to cut it down.";
+      if (branch hasnt moved)
+        "Don't leave the branch behind.";
+  ],
+has light;
+
+!----------------------------------------
+! Trees
+!----------------------------------------
+Object "trees" room08
+with
+  name 'tree' 'trees' 'trunk' 'trunks' 'intertwined' 'branches',
+  description THICK_FOLIAGE_BLOCKS_SUN,
+  before
+  [;
+    Climb:
+      "The thick foliage and intertwined branches make climbing difficult.";
+    Cut:
+      "If you want to cut down trees, play 'The Woodcutter's Quest'.";
+  ],
+has scenery;
+
+!----------------------------------------
+! Sunlight
+!----------------------------------------
+Object "sunlight" room08
+with
+  name 'sun' 'light' 'sunlight' 'sky',
+  description THICK_FOLIAGE_BLOCKS_SUN,
+has scenery;
+
+!----------------------------------------
+! Treeless area (floating object)
+!----------------------------------------
+Object "treeless area"
+with
+  name 'treeless' 'area' 'clearing',
+  description "The treeless area forms a transition between the green foliage of the forest and the barren mountains.",
+  found_in room08 room09,
+has scenery;
+
+!----------------------------------------
+! Long branch
+!----------------------------------------
+Object branch "long branch" room08
+with
+  name 'long' 'straight' 'branch',
+  initial "A long branch is hanging down from one of the trees.",
+  description
+  [;
+    print "It's a long straight branch, as thick as your forearm and very sturdy.";
+    if (self has static)
+      print " It looks like it's broken off one of the trees, but still attached.";
+    "";
+  ],
+  before
+  [;
+    Burn:
+      if (second == nothing && TestScope(fire))
+      {
+        print "(with the fire)^";
+        second = fire;
+      }
+      if (second == nothing)
+        "You can't see anything here that will burn the branch.";
+      if (second == coals)
+        "The coals aren't hot enough to burn the branch.";
+      if (second ~= fire)
+        "You can't burn the branch with ", (ThatOrThose)second, ".";
+      "You try burning the branch with the weak grass fire, but the fire's not hot enough for the branch to catch light.";
+    Cut:
+      if (self hasnt static)
+        "You're not here to cut wood.";
+      if (second == nothing && axe in player)
+      {
+        print "(with the axe)^";
+        second = axe;
+      }
+      if (second == nothing)
+        print_ret (string)YOU_DONT_HAVE_ANYTHING_SUITABLE, "for cutting timber.";
+      if (second notin player)
+        "You're not carrying ", (the)second, ".";
+      if (second ~= axe)
+        "You can't very well cut the branch with ", (a)second, ".";
+      give self moved ~static;
+      "You swing the axe and the branch falls to the ground.";
+    Insert, PutOn:
+      if (second == campfire or fire && fire in campfire)
+        <<Burn self fire>>;
+      if (second == campfire or coals)
+        "You try stirring the coals with the long branch, but to no avail.";
+    Take:
+      if (self has static)
+        "It's still attached to a tree. You'll have to cut it free.";
+  ],
+has static;
+
+!========================================
+! Room 9: Foot of Mountain
+!========================================
+Object room09 "Foot of Mountain"
+with
+  description "You've reached the foot of a very high mountain, just below the snowline. A treeless region extends to the north and a path, almost hidden by the rocks and snow, climbs up the mountain to the east, where it disappears among the snow-capped rocks. Don't go that way unless you're wearing something warm.",
+  n_to room07,
+  e_to
+  [;
+    snow.time_left = 0;
+    return room12;
+  ],
+  u_to
+  [;
+    snow.time_left = 0;
+    return room12;
+  ],
+  before
+  [;
+    Hint:
+      if (torch notin player)
+        "Come back later when you have something that needs to be set alight.";
+      if (torch has light && room12 hasnt visited)
+        print_ret (string)YOU_HAVENT_BEEN_EAST_YET;
+      if (torch has light)
+        rfalse;
+      if (coals hasnt light && fire notin campfire)
+        "When you were a little boy, you learnt that blowing on warm coals was a good way to rekindle a fire, but they won't stay hot for long.";
+      if (fire notin campfire)
+        "You need some fuel to start a fire. Something dry would be good.";
+      "Now that you have a fire, try lighting the torch.";
+  ],
+has light;
+
+!----------------------------------------
+! Foot of mountain
+!----------------------------------------
+Object "mountain" room09
+with
+  name 'foot' 'of' 'very' 'high' 'mountain' 'snowline',
+  description "Make sure you're wearing something warm before climbing any higher.",
+  before
+  [;
+    Climb:
+      <<Go FAKE_U_OBJ>>;
+  ],
+has scenery;
+
+!----------------------------------------
+! Path
+!----------------------------------------
+Object "path" room09
+with
+  name 'path' 'snow-capped' 'snow' 'capped' 'rocks',
+  description "The path winds its way up the mountain in between the snow-capped rocks.",
+  before
+  [;
+    Climb:
+      <<Go FAKE_U_OBJ>>;
+  ],
+has scenery;
+
+!----------------------------------------
+! Campfire
+!----------------------------------------
+Object campfire "campfire" room09
+with
+  parse_name
+  [ nw i flag;
+    nw = NextWord();
+    while (nw == 'circle' or 'of' or 'stones' or 'campfire' or 'camp' or 'fire' or 'fireplace')
+    {
+      i++;
+      if (nw == 'fire' && TestScope(fire))
+        flag++;
+      nw = NextWord();
+    }
+    if (i == flag)
+      return 0;
+    return i;
+  ],
+  description
+  [;
+    print "The campfire consists of a circle of stones. ";
+    <<Search self>>;
+  ],
+  before
+  [;
+    Blow:
+      if (coals in self)
+        <<Blow coals>>;
+    Burn:
+      if (fire in self)
+        "It's already lit.";
+      else
+        print_ret (string)TRY_BLOWING_ON_COALS;
+    Extinguish:
+      if (fire notin self)
+        "It's not lit.";
+      else
+        <<Extinguish fire>>;
+    Receive, ThrownAt:
+      if (noun ~= grass)
+        "You should only put flammable things on the campfire.";
+      if (fire in self)
+      {
+        remove grass;
+        fire.time_left = 10;
+        "You top up the fire.";
+      }
+      if (coals in self && coals has light)
+      {
+        remove grass;
+        StopTimer(coals);
+        give coals ~light;
+        remove coals;
+        move fire to self;
+        StartTimer(fire, 10);
+        "The grass catches fire and begins to burn. You now have a crackling fire, but it's not likely to last long.";
+      }
+      move grass to self;
+      "You place the grass on the campfire, but it's not hot enough to catch light.";
+  ],
+has static supporter;
+
+!----------------------------------------
+! Coals
+!----------------------------------------
+Object coals "coals" campfire
+with
+  name 'small' 'pile' 'of' 'remains' 'coal' 'coals' 'glowing' 'embers',
+  short_name
+  [;
+    if (self has light)
+      print "glowing ";
+    rfalse;
+  ],
+  invent
+  [;
+    if (inventory_stage == 2)
+      rtrue;
+  ],
+  description
+  [;
+    print "It's a small pile of coals";
+    if (self hasnt light)
+      ", still warm to the touch.";
+    else
+      ". They're glowing brightly, but that won't last long.";
+  ],
+  before
+  [;
+    Blow:
+      print "You blow vigorously on the coals and manage to revive them";
+      if (self hasnt light)
+      {
+        give self light;
+        StartTimer(self, 2);
+      }
+      else
+        self.time_left = 2;
+      if (grass notin campfire)
+        ", but that'll only last for a few seconds.";
+      give self ~light;
+      StopTimer(self);
+      remove self;
+      remove grass;
+      move fire to campfire;
+      StartTimer(fire, 10);
+      ". The embers light the grass and you soon have a crackling fire, but it won't last long.";
+    Burn:
+      if (self hasnt light)
+        "Try blowing on them.";
+      else
+        "They're already glowing. If you expect to start a fire, you'll have to put some fuel on them.";
+    Extinguish:
+      if (self hasnt light)
+        "They're not lit.";
+      else
+        "Why bother? They'll cool down soon enough.";
+    Pull, Push, Take, Touch, Turn:
+      "Ouch! They're too hot to touch with your bare hands.";
+  ],
+  time_out
+  [;
+    give self ~light;
+    if (player in room09)
+      "^The coals die down.";
+  ],
+  time_left 0,
+has pluralname static;
+
+!----------------------------------------
+! Small crackling fire
+!----------------------------------------
+Object fire "small crackling fire"
+with
+  parse_name
+  [ nw i flag;
+    nw = NextWord();
+    while (nw == 'small' or 'crackling' or 'grass' or 'fire')
+    {
+      i++;
+      if (nw == 'grass' && TestScope(grass))
+        flag++;
+      nw = NextWord();
+    }
+    if (i == flag)
+      return 0;
+    return i;
+  ],
+  description "It's a small grass fire. It won't last very long.",
+  before
+  [;
+    Burn:
+      "It's already lit.";
+    Extinguish:
+      StopTimer(self);
+      remove self;
+      move coals to campfire;
+      give coals light;
+      StartTimer(coals, 2);
+      "You extinguish the fire and all that's left are some glowing coals.";
+    Pull, Push, Take, Touch, Turn:
+      "Ouch! You burnt your hand.";
+  ],
+  time_out
+  [;
+    remove self;
+    move coals to campfire;
+    give coals light;
+    StartTimer(coals, 2);
+    if (player in room09)
+      "^Little by little, the grass is completely consumed and only a few glowing coals remain.";
+  ],
+  time_left 0,
+has static;
+
+!========================================
+! Room 10: In Front of Small Cave
+!========================================
+Object room10 "In Front of Small Cave"
+with
+  description "The side of the valley rises to the east and west, but the soil is so friable that it would be useless to try climbing it. Numerous tracks of small animals wind through the undergrowth and a larger one heads into a small cave to the south. The tall rocks that you passed earlier are to the north.",
+  n_to room03,
+  s_to room11,!Conditional, see below
+  in_to room11,!Conditional, see below
+  before
+  [;
+    Go:
+      if (selected_direction == s_to or in_to && bear hasnt general)
+        StartDaemon(bear);
+    Hint:
+      if (room11 hasnt visited)
+        "You haven't seen inside the cave yet.";
+  ],
+has light;
+
+!----------------------------------------
+! Side of valley
+!----------------------------------------
+Object "valley" room10
+with
+  name 'side' 'of' 'valley' 'soil',
+  description "You're hemmed in by the sides of the valley, so you can only go north or south.",
+  before
+  [;
+    Dig:
+      "All you find is worms, so you cover them over again.";
+  ],
+has scenery;
+
+!----------------------------------------
+! Animal tracks
+!----------------------------------------
+Object "tracks" room10
+with
+  name 'track' 'tracks' 'of' 'small' 'animal' 'animals' 'undergrowth',
+  description "Animal tracks wind their way through the undergrowth.",
+has pluralname scenery;
+
+!----------------------------------------
+! Small cave (floating object)
+!----------------------------------------
+Object "cave"
+with
+  name 'small' 'cave',
+  description "The small cave is dark inside, but provides shelter from the cold outside.",
+  before
+  [;
+    Enter:
+      if (self in room10)
+        <<Go FAKE_S_OBJ>>;
+    Exit:
+      if (self in room11)
+        <<Go FAKE_N_OBJ>>;
+  ],
+  found_in room10 room11,
+has scenery;
+
+!========================================
+! Room 11: Small Cave
+!========================================
+Object room11 "Small Cave"
+with
+  description "You're inside a small cave, where the air is less cold than outside, but it's filled with a horrible stench. You can see the reason for it when you look around on the ground. There are numerous animal bones, and the remains of rotting flesh can still be seen on some of them. The only respite from the stench is outside the cave to the north.",
+  n_to room10,
+  out_to room10,
+  before
+  [;
+    Go:
+      if (selected_direction == n_to or out_to && bear hasnt general)
+        StopDaemon(bear);
+    Hint:
+      if (location == thedark)
+        "Come back when you have a light source.";
+      if (bear hasnt general)
+        "The bear looks very warm in his thick fur, unlike you, but he's not going to give it up while he's alive.";
+      if (pelt in bear)
+        "The bear has no further use for his thick fur, but you do.";
+      if (pelt hasnt moved)
+        "Don't leave the pelt behind.";
+    Listen:
+      if (bear hasnt general)
+        "You hear heavy breathing.";
+    Smell:
+      if (noun == nothing)
+        "It stinks in here.";
+  ],
+has;
+
+!----------------------------------------
+! Animal bones
+!----------------------------------------
+Object "animal bones" room11
+with
+  article "numerous",
+  name 'numerous' 'animal' 'bone' 'bones' 'remains' 'of' 'rotting' 'flesh' 'ground' 'floor',
+  description "The animal bones are probably the remains of the bear's recent meals.",
+  before
+  [;
+    Eat, Take:
+      "You have no use for animal bones and they're certainly not fit for human consumption.";
+  ],
+has pluralname scenery;
+
+!----------------------------------------
+! Brown bear
+!----------------------------------------
+Object bear "brown bear" room11
+with
+  short_name
+  [;
+    if (self has general)
+      print "dead ";
+    rfalse;
+  ],
+  parse_name
+  [ nw i;
+    nw = NextWord();
+    while (nw == 'huge' or 'brown' or 'bear' || (nw == 'dead' && self has general))
+    {
+      i++;
+      nw = NextWord();
+    }
+    return i;
+  ],
+  description
+  [;
+    print "He's a huge brown bear ";
+    if (pelt in self)
+      print "with a thick fur that's ideal for keeping him warm during the coming winter months. ";
+    else
+      print "that's been skinned to remove his pelt. ";
+    if (self hasnt general)
+      "He looks harmless, but he's keeping an eye on you, just as surely as you're keeping an eye on him.";
+    print "He now lies lifeless on the ground";
+    if (pelt notin self)
+      print", bare and bloody";
+    ".";
+  ],
+  life
+  [;
+    if (self has general)
+      "Don't waste your time. The bear is dead.";
+    Attack:
+      if (second == nothing && axe in player)
+      {
+        print "(with the axe)^";
+        second = axe;
+      }
+      if (second == nothing)
+        "You can't attack the bear with your hands. They're bare hands, not bear hands!";
+      if (second ~= axe)
+      {
+        deadflag = 1;
+        "You attack the bear with ", (the)second, ". In self defence, the giant animal lunges at you with a roar and tears you to pieces in seconds.";
+      }
+      if (axe notin player)
+        "You're not carrying the axe.";
+      give bear general;
+      StopDaemon(self);
+      print_ret (string)YOU_TAKE_AN_ALMIGHTY_SWING, "and cut the bear down, just as he's about to lunge at you.";
+  ],
+  orders
+  [;
+    if (self has general)
+      print_ret (string)BEAR_IS_NOT_LIKELY_TO, "obey your orders when he's dead.";
+    else
+      "You can't order the bear about.";
+  ],
+  before
+  [;
+    Cut:
+      <<Attack self second>>;
+    Eat:
+      print "The bear ";
+      if (self hasnt general)
+        "is likely to eat you before you can eat him.";
+      else
+        "might be dead, but it's raw. You'd have to cook it first, but this is no time to be thinking about your stomach.";
+    Skin:
+      <<Cut pelt second>>;
+    Take:
+      print "The bear ";
+      if (self hasnt general)
+        "is likely to take your life before you can take him anywhere.";
+      else
+        "might be dead, but he's too heavy to carry, especially with all his winter fat.";
+  ],
+  daemon
+  [;
+    if (location == thedark)
+      "^You hear deep breathing in the darkness.";
+    print "^The bear ";
+    switch (random(6))
+    {
+      1:"sniffs at the air.";
+      2:"claws at the cave floor.";
+      3:"starts to stand up, then changes its mind.";
+      4:"looks at you with idle curiosity.";
+      5:"shifts its weight.";
+      6:"growls softly.";
+    }
+  ],
+has animate transparent;
+
+!----------------------------------------
+! Pelt
+!----------------------------------------
+Object pelt "pelt" bear
+with
+  name 'pelt' 'thick' 'fur',
+  description
+  [;
+    print "It's the ";
+    if (self in bear)
+      "thick fur of the brown bear. The people of your tribe prize the pelt of the brown bear for warm clothing during winter.";
+    else
+      "pelt of the brown bear that you killed in the small cave.";
+  ],
+  before
+  [;
+    Cut:
+      if (self notin bear)
+        "You've already done that.";
+      if (second == nothing && axe in player)
+      {
+        print "(with the axe)^";
+        second = axe;
+      }
+      if (second == nothing)
+        print_ret (string)YOU_DONT_HAVE_ANYTHING_SHARP_ENOUGH;
+      if (second notin player)
+        "You're not carrying ", (the)second, ".";
+      if (second ~= axe)
+        "You can't very well cut the bear's fur with ", (a)second, ".";
+      if (bear hasnt general)
+        "You can't very well cut the bear's fur while it's alive.";
+      move self to location;
+      "Using the sharp blade of your axe, you skillfully separate the pelt from the fat and muscle of the bear's carcass. It takes a while, but when you're finished, you lay it out on the floor of the cave to admire your handiwork.";
+    Remove, Take:
+      if (bear hasnt general)
+        print_ret (string)BEAR_IS_NOT_LIKELY_TO, "give up its fur without a fight.";
+      if (self in bear)
+        "You can't just remove the bear's fur like you would remove your shirt or pants. You'll have to skin it with something sharp.";
+  ],
+has clothing;
+
+!========================================
+! Room 12: Base of Path
+!========================================
+Object room12 "Base of Path"
+with
+  description "You find yourself at the base of a snow-covered path that winds its way up the slopes of the mountain. The path to the west goes down the mountain until it drops below the snowline. There are also footprints in the snow heading to the east.",
+  e_to
+  [;
+    if (warrior hasnt general && warrior.blinded == false)
+    {
+      warrior.time_left = 0;
+      StartDaemon(warrior);
+    }
+    return room13;
+  ],
+  w_to room09,
+  u_to room14,
+  d_to room09,
+  before
+  [;
+    Hint:
+      if (pelt hasnt worn)
+        print_ret (string)PUT_SOMETHING_WARM_ON;
+      if (room13 hasnt visited)
+        "Follow the footprints.";
+      if (room14 hasnt visited)
+        "You haven't been up the snow-covered path yet.";
+  ],
+has light;
+
+!----------------------------------------
+! Mountain (floating object)
+!----------------------------------------
+Object "mountain"
+with
+  name 'mountain',
+  description "It's covered in snow.",
+  found_in room12 room13 room14 room15 room16,
+has scenery;
+
+!----------------------------------------
+! Snow (floating object)
+!----------------------------------------
+Object snow "snow"
+with
+  article "lots of",
+  name 'snow' 'fresh' 'white' 'crystal' 'crystals' 'cold',
+  description "The crystals of snow sparkle in the sunlight. It looks fresh and white, but cold, very cold.",
+  before
+  [;
+    Take:
+      "You grab a handful of snow, but it quickly melts in the heat of your hand.";
+  ],
+  each_turn
+  [;
+    if (pelt has worn)
+    {
+      self.time_left = 0;
+      rtrue;
+    }
+    switch (self.time_left++)
+    {
+      0:"^It's bitterly cold in the snow.";
+      1:"^Your fingers have gone numb. You'd better put something warm on.";
+      2:"^You're shivering uncontrollably and your teeth are chattering.";
+      3:deadflag = 1;
+        "^Little by little, the cold has frozen all your muscles. You finally succumb to the cold and collapse in the snow, where you freeze to death.";
+    }
+  ],
+  time_left 0,
+  found_in room12 room13 room14 room15 room16,
+has scenery;
+
+!----------------------------------------
+! Base of path
+!----------------------------------------
+Object "path" room12
+with
+  name 'base' 'of' 'snow-covered' 'path',
+  description "The path goes up the mountain, where the snow gets thicker, and down the mountain, where the snow thins out to nothing below the snowline.",
+has scenery;
+
+!----------------------------------------
+! Footprints
+!----------------------------------------
+Object "footprints" room12
+with
+  name 'footprints' 'print' 'prints' 'track' 'tracks',
+  description
+  [;
+    print "The prints heading east look human, but they're not yours.";
+    if (room13 has visited)
+      print " A second set of tracks adjacent to them are yours.";
+    "";
+  ],
+has pluralname scenery;
+
+!========================================
+! Room 13: Mountain Path
+!========================================
+Object room13 "Mountain Path"
+with
+  description "The footprints in the snow led you to an ancient mountain path that's now impassable due to enormous boulders from a past landslide. The only way out of here is back to the west.",
+  w_to
+  [;
+    if (warrior hasnt general)
+      StopDaemon(warrior);
+    return room12;
+  ],
+  before
+  [;
+    Hint:
+      if (pelt hasnt worn)
+        print_ret (string)PUT_SOMETHING_WARM_ON;
+      if (warrior hasnt general)
+      {
+        if (warrior.blinded)
+          "Take advantage of the situation while the warrior is blinded.";
+        print "The warrior is too big for you to fight. You need to find a way to put him at a disadvantage. ";
+        if (urn in nothing)
+          "You missed something in the tomb that will help.";
+        else
+          "Try blinding him.";
+      }
+      if (sandals in nothing)
+        "Examine the dead warrior to see if he's got anything useful.";
+      if (sword hasnt moved)
+        "Don't leave the sword behind.";
+      if (sword hasnt proper)
+        "Examine the sword and the hilt.";
+      if (laces has scenery)
+        "It's too cold to wear sandals in this weather, but have you examined them? They have something you may need.";
+  ],
+has light;
+
+!----------------------------------------
+! Path
+!----------------------------------------
+Object "path" room13
+with
+  name 'ancient' 'impassable' 'path',
+  description "It's impassable. You'll have to return to the west.",
+has scenery;
+
+!----------------------------------------
+! Boulders
+!----------------------------------------
+Object "boulders" room13
+with
+  name 'enormous' 'boulders' 'landslide',
+  description "The boulders here are no doubt from a past landslide. There's no way to get past them.",
+has scenery;
+
+!----------------------------------------
+! Massive warrior
+!----------------------------------------
+Object warrior "warrior" room13
+with
+  short_name
+  [;
+    if (self hasnt general)
+      print "massive ";
+    else
+      print "dead ";
+    rfalse;
+  ],
+  parse_name
+  [ nw i;
+    nw = NextWord();
+    while (nw == 'tall' or 'massive' or 'warrior' or 'man' || (nw == 'dead' && self has general))
+    {
+      i++;
+      nw = NextWord();
+    }
+    return i;
+  ],
+  description
+  [;
+    print "He's a massive man, probably 7-feet tall, and packed with solid muscle.";
+    if (self.blinded)
+      " He's temporarily blinded by the ashes and holding a hand over his eyes as he thrashes about wildly and growls at you like a wild animal.";
+    if (self has general)
+    {
+      print " That muscle won't do him any good now, as he's lying lifeless on the ground in a pool of blood.";
+      if (sandals in nothing)
+      {
+        move sandals to location;
+        print " He's wearing a pair of sandals that look to be just your size, so you take them off his feet, as he won't be needing them any more.";
+      }
+    }
+    "";
+  ],
+  life
+  [;
+    if (self has general)
+      print_ret (string)DONT_WASTE_TIME_HES_DEAD;
+    Answer, Ask, Talk, Tell:
+      "He doesn't understand you. Perhaps he speaks a different language.";
+    Attack:
+      if (second == nothing && axe in player)
+      {
+        print "(with the axe)^";
+        second = axe;
+      }
+      if (second == nothing && branch in player)
+      {
+        print "(with the long branch)^";
+        second = branch;
+      }
+      if (second == nothing)
+        "Don't be daft. You can't attack a massive warrior with your bare hands.";
+      if (second ~= axe or branch)
+        "You'll need a more appropriate weapon than ", (a)second, ".";
+      if (~~self.blinded)
+      {
+        deadflag = 1;
+        "The warrior is no fool. When he sees you raise ", (the)second, " to strike a blow, he quickly draws his sword and slices your head off.";
+      }
+      if (second == branch)
+        "You whack the massive warrior over the head, but that only angers him more.";
+      move sword to location;
+      give self general;
+      self.blinded = false;
+      StopDaemon(self);
+      "As the warrior flounders about, you take advantage of his inability to see you and strike him in the chest with your axe. He drops his sword, clutches at his chest, then collapses lifeless to the ground.";
+  ],
+  orders
+  [;
+    if (self has general)
+      print_ret (string)DONT_WASTE_TIME_HES_DEAD;
+    "The warrior just grunts something incomprehensible.";
+  ],
+  daemon
+  [;
+    print "^The warrior ";
+    if (self.blinded == true)
+    {
+      switch (random(6))
+      {
+        1:"thrashes about trying to find you.";
+        2:"yells something incomprehensible.";
+        3:"swings his arms in an attempt to hit you.";
+        4:"doesn't look very happy.";
+        5:"tries to clear the ashes out of his eyes.";
+        6:"punches at the air in the hope that one of his punches will strike you.";
+        7:"roars like a wounded animal.";
+      }
+    }
+    switch (self.time_left++)
+    {
+      0:"looks surprised to see you.";
+      1:"says something incomprehensible. He must speak another language.";
+      2:"puts his hand on his sword. Oh, oh, I think he's going to strike. You'd better get out of here.";
+      3:deadflag = 1;
+        "draws his sword and strikes you down in a single blow.";
+    }
+  ],
+  time_left 0,
+  blinded false,
+has animate transparent;
+
+!----------------------------------------
+! Legendary sword
+!----------------------------------------
+Object sword "sword"
+with
+  name 'legendary' 'beautiful' 'sword' 'valascar',
+  short_name
+  [;
+    if (self hasnt proper)
+      rfalse;
+    print "Valascar";
+    rtrue;
+  ],
+  description "It's a beautiful sword. There are magical engravings on the hilt in a language you don't recognise.",
+  add_to_scope hilt,
+has;
+
+!----------------------------------------
+! Hilt (attached to sword)
+!----------------------------------------
+Object hilt "hilt"
+with
+  name 'hilt' 'magical' 'engravings',
+  description
+  [;
+    give sword proper;
+    "You run your finger over the engravings in the hope that it will help you understand them, but you can only make out the word 'Valascar'. This must be the name of the sword.";
+  ],
+  before
+  [;
+    Search:
+      <<Examine self>>;
+  ],
+has scenery;
+
+!----------------------------------------
+! Leather sandals
+!----------------------------------------
+Object sandals "leather sandals"
+with
+  name 'braided' 'leather' 'sandals',
+  description
+  [;
+    print "They're braided leather sandals";
+    if (laces has scenery)
+      " with very long laces.";
+    else
+      ", but you can no longer do them up, as the laces have been removed.";
+  ],
+  before
+  [;
+    Wear:
+      print "This climate is not suitable for such footwear. Besides, ";
+      if (laces hasnt scenery)
+        print "the laces are missing and ";
+      "you already have your fur boots.";
+  ],
+  add_to_scope
+  [;
+    if (laces has scenery)
+      PlaceInScope(laces);
+  ],
+has pluralname;
+
+!----------------------------------------
+! Leather laces
+!----------------------------------------
+Object laces "leather laces"
+with
+  name 'long' 'leather' 'laces',
+  description
+  [;
+    print "They're very long leather laces used to lace up ";
+    if (self has scenery)
+      "the sandals.";
+    else
+      "a pair of sandals.";
+  ],
+  before
+  [;
+    Take:
+      if (self has scenery)
+      {
+        give self ~scenery;
+        give sandals ~clothing;
+        move self to player;
+        update_moved = true;
+        "You take some time unthreading the laces and now have two strips of long leather laces.";
+      }
+    Tie:
+      if (self has scenery)
+        "You'll have to get them first. They're still threaded through the sandals.";
+      if (second == nothing && location == room18)
+      {
+        print "(to the support ropes)^";
+        second = ropes;
+      }
+      if (second ~= bridge or ropes)
+        rfalse;
+      <<Repair bridge self>>;
+    Untie:
+      if (self has scenery)
+        <<Take self>>;
+  ],
+has pluralname scenery;
+
+!========================================
+! Room 14: Snowy Path
+!========================================
+Object room14 "Snowy Path"
+with
+  description
+  [;
+    print "You're on a snowy path that leads up the mountain towards the summit and down to the base of the path, where the snow isn't quite as deep.";
+    if (landslide in self)
+      print " There are now traces of a recent landslide that's exposed a crack in the side of the mountain to the east.";
+    "";
+  ],
+  e_to
+  [;
+    if (crack in self)
+      return room17;
+  ],
+  u_to room15,
+  d_to room12,
+  in_to
+  [;
+    if (crack in self)
+      return room17;
+  ],
+  before
+  [;
+    Hint:
+      if (pelt hasnt worn)
+        print_ret (string)PUT_SOMETHING_WARM_ON;
+      if (room15 hasnt visited)
+        "You haven't been to the top of the path yet.";
+      if (crack in location && room17 hasnt visited)
+        "Try entering the crack in the rock.";
+  ],
+has light;
+
+!----------------------------------------
+! Snowy path
+!----------------------------------------
+Object "snowy path" room14
+with
+  name 'snowy' 'path',
+  description "The path is barely visible in the snow.",
+has scenery;
+
+!----------------------------------------
+! Crack in the rock
+!----------------------------------------
+Object crack "crack in the rock"
+with
+  name 'crack' 'in' 'rock' 'narrow' 'passage' 'dark' 'tunnel',
+  description "There's a crack in the rock that was exposed by the recent landslide. It reveals a dark tunnel to the east.",
+  before
+  [;
+    Enter:
+      <<Go FAKE_E_OBJ>>;
+  ],
+has static;
+
+!----------------------------------------
+! Traces of a recent landslide
+!----------------------------------------
+Object landslide "recent landslide"
+with
+  article "traces of a",
+  name 'traces' 'of' 'recent' 'landslide' 'rocks' 'rubble',
+  description "There are rocks and rubble from the recent landslide.",
+has static;
+
+!========================================
+! Room 15: Top of Path
+!========================================
+Object room15 "Top of Path"
+with
+  description "You've reached the top of the mountain where the path is suffocated by an enormous mass of snow. You can only go east or back down the mountain.",
+  e_to room16,
+  d_to room14,
+  before
+  [;
+    Hint:
+      if (pelt hasnt worn)
+        print_ret (string)PUT_SOMETHING_WARM_ON;
+      if (boulder in self)
+        "Have you tried pushing the boulder? Have you found something that would make a good lever?";
+      if (room16 hasnt visited)
+        print_ret (string)YOU_HAVENT_BEEN_EAST_YET;
+  ],
+has light;
+
+!----------------------------------------
+! Top of path
+!----------------------------------------
+Object "path" room15
+with
+  name 'top' 'of' 'path' 'summit',
+  description "You can no longer see the path, as it's covered by snow.",
+has scenery;
+
+!----------------------------------------
+! Boulder
+!----------------------------------------
+Object boulder "boulder" room15
+with
+  name 'huge' 'rounded' 'boulder',
+  description "It's a huge rounded boulder, just like those you used to roll down the hill to disperse your enemy at the battle of Grimshaw. That was Garmon's idea.",
+  before
+  [;
+    Attack, Cut:
+      if (second == nothing && sword in player)
+      {
+        print "(with ", (the)sword, ")^";
+        second = sword;
+      }
+      if (second == nothing && axe in player)
+      {
+        print "(with the axe)^";
+        second = axe;
+      }
+      if (second == nothing)
+        print_ret (string)YOU_THINK_BETTER_OF_IT;
+      if (second notin player)
+        "You're not carrying ", (the)second, ".";
+      if (second ~= sword or axe)
+        "You attack the boulder with ", (the)second, (string)BUT_IT_RESISTS_ONSLAUGHT;
+      "Clang! ", (The)second, " emits sparks when it connects with the boulder, but nothing more.";
+    Pry:
+      if (second == nothing && branch in player)
+      {
+        print "(with the branch)^";
+        second = branch;
+      }
+      if (second == nothing)
+        print_ret (string)YOU_DONT_HAVE_ANYTHING_SUITABLE, "to pry the boulder.";
+      if (second ~= branch)
+        "You can't pry the boulder with ", (a)second, ".";
+      move boulder to limbo;
+      move crack to room14;
+      move landslide to room14;
+      "You wedge the branch under the boulder and, using another rock as a pivot, you put all your weight on the rudimentary lever. The boulder becomes dislodged and rolls down the hill, creating a minor landslide in its wake. Whoops!";
+    Push:
+      "You put your back against the boulder, brace yourself, then push with all your might, but the boulder won't budge. You need a lever to pry it.";
+  ],
+has static;
+
+!========================================
+! Room 16: Edge of Precipice
+!========================================
+Object room16 "Edge of Precipice"
+with
+  description "You've pushed yourself to the edge of a threatening precipice that cuts off this side of the mountain. As you gaze towards the east, you glimpse a stone tower whose ramparts peek above a thick fog. Looking down, and trying not to be overcome by vertigo, you see a long suspension bridge that hangs between the two walls of a chasm. It's a long way down and you can't get to it from here. It's fairly clear that the only way off this mountain is the way you came back to the west.",
+  w_to room15,
+  before
+  [;
+    Hint:
+      if (pelt hasnt worn)
+        print_ret (string)PUT_SOMETHING_WARM_ON;
+      if (amulet in nothing)
+      {
+        print "Did you ask the old man about Grenhor, the legendary sword and the amulet?";
+        if (sword notin player)
+          print " Come back when you've got the sword.";
+        "";
+      }
+      if (amulet hasnt moved)
+        "Don't leave the amulet behind.";
+    Jump:
+      "Jumping into the chasm is a sure way to a quick death.";
+  ],
+has light;
+
+!----------------------------------------
+! Edge of precipice
+!----------------------------------------
+Object "precipice" room16
+with
+  name 'edge' 'of' 'threatening' 'precipice',
+  description "The precipice is very, very steep. There's no way down, so don't even think about it.",
+has scenery;
+
+!----------------------------------------
+! Stone tower
+!----------------------------------------
+Object "stone tower" room16
+with
+  name 'stone' 'tower' 'ramparts' 'thick' 'fog',
+  description "That must surely be Grenhor's castle in the fog. All you have to do is get there.",
+has scenery;
+
+!----------------------------------------
+! Suspension bridge
+!----------------------------------------
+Object "suspension bridge" room16
+with
+  name 'long' 'suspension' 'bridge' 'two' 'walls' 'of' 'chasm',
+  description "That suspension bridge looks like the only means of getting across the chasm, so that should be your next destination.",
+has scenery;
+
+!----------------------------------------
+! Stone block
+!----------------------------------------
+Object block "stone block" room16
+with
+  parse_name
+  [ nw i;
+    nw = NextWord();
+    while (nw == 'stone' or 'block' || (self has general && nw == 'split' or 'cleaved' or 'two' or 'halves'))
+    {
+      i++;
+      nw = NextWord();
+    }
+    return i;
+  ],
+  short_name
+  [;
+    if (self has general)
+      print "cleaved ";
+    rfalse;
+  ],
+  description
+  [;
+    print (string)STONE_BLOCK_IS_HALF_BURIED_IN_SNOW;
+    if (self has general)
+      print " It's been split in two and the two halves are separated at the top like an open clam.";
+    "";
+  ],
+  before
+  [;
+    Attack, Cut:
+      if (self has general)
+        "You've already split it in two and the stone block revealed its treasure. There's no need to turn it into gravel.";
+      if (second == nothing && sword in player)
+      {
+        print "(with ", (the)sword, ")^";
+        second = sword;
+      }
+      if (second == nothing && axe in player)
+      {
+        print "(with the axe)^";
+        second = axe;
+      }
+      if (second == nothing)
+        print_ret (string)YOU_THINK_BETTER_OF_IT;
+      if (second notin player)
+        "You're not carrying ", (the)second, ".";
+      if (second ~= sword or axe)
+        "You attack the stone block with ", (the)second, (string)BUT_IT_RESISTS_ONSLAUGHT;
+      if (second == axe)
+        "Clang! The axe emits sparks when it connects with the stone block, but nothing more.";
+      give self general;
+      move amulet to location;
+      print_ret (string)YOU_TAKE_AN_ALMIGHTY_SWING, "with the magical sword and it cleaves the stone block in two. The two halves separate and an amulet falls into the snow.";
+    Pull, Push, Take:
+      print_ret (string)STONE_BLOCK_IS_HALF_BURIED_IN_SNOW;
+  ],
+has static;
+
+!----------------------------------------
+! Ancient amulet
+!----------------------------------------
+Object amulet "ancient amulet"
+with
+  article "an",
+  name 'ancient' 'amulet' 'symbol' 'of' 'high' 'magic',
+  description "It's a symbol of high magic affixed to a gold chain.",
+  add_to_scope chain,
+has clothing;
+
+!----------------------------------------
+! Gold chain
+!----------------------------------------
+Object chain "gold chain"
+with
+  name 'gold' 'chain',
+  description
+  [;
+    if (amulet hasnt worn)
+      "It's attached to the amulet so that you can wear it around your neck.";
+    else
+      "You can't see it while it's hanging around your neck.";
+  ],
+  before
+  [;
+    Take:
+      "You can't take it by itself, as it's attached to the amulet.";
+  ],
+has scenery;
+
+!========================================
+! Room 17: Long Tunnel
+!========================================
+Object room17 "Long Tunnel"
+with
+  description "You're passing through a very long tunnel that must have been dug by an ancient people. Was it a mine or was it a means of access from one side of the mountain to the other? You may never know. The tunnel heads east and west with a dim circle of light in both directions.",
+  e_to
+  [;
+    if (web in self)
+    {
+      deadflag = 1;
+      "As you move east, you get tangled up in a giant spider web. You feel something hairy crawling over you, followed by a painful bite. Your", (string)EYES_GO_BLURRY_AND_YOU_PASS_OUT;
+    }
+    return room18;
+  ],
+  w_to
+  [;
+    snow.time_left = 0;
+    return room14;
+  ],
+  before
+  [;
+    Hint:
+      if (location == thedark)
+        "Come back when you have a light source.";
+      if (web in self)
+        "Spider webs can be burnt with an open flame.";
+      if (room18 hasnt visited)
+        print_ret (string)YOU_HAVENT_BEEN_EAST_YET;
+  ],
+has;
+
+!----------------------------------------
+! Tunnel
+!----------------------------------------
+Object "tunnel" room17
+with
+  name 'very' 'long' 'tunnel',
+  description
+  [;
+    print "The tunnel is long and dark";
+    if (web in location)
+      print ", but beware of the spider web to the east";
+    ".";
+  ],
+has scenery;
+
+!----------------------------------------
+! Circles of light
+!----------------------------------------
+Object "circles of light" room17
+with
+  name 'dim' 'circle' 'circles' 'of' 'light',
+  description "There are two circles of light at the far ends of the tunnel, one to the east and one to the west.",
+has pluralname scenery;
+
+!----------------------------------------
+! Spider web
+!----------------------------------------
+Object web "spider web" room17
+with
+  name 'spider' 'web',
+  description "A spider web is a web with an active spider. A cobweb is an abandoned web that's covered in dust. This is a spider web, NOT a cobweb, so be careful!",
+  before
+  [;
+    Burn:
+      if (second == nothing && torch in player && torch has light)
+      {
+        print "(with the lit torch)^";
+        second = torch;
+      }
+      if (second == nothing)
+        "You have nothing to burn it with.";
+      if (second ~= torch || torch hasnt light)
+        "You can't burn the web with ", (ThatOrThose)second, ".";
+      remove self;
+      "When you hold the lit torch up to the web, it melts away and a large hairy thing skitters off into the darkness. Hopefully, it won't return to take its revenge on you.";
+    Cut:
+      if (second == nothing && axe in player)
+      {
+        print "(with the axe)^";
+        second = axe;
+      }
+      if (second == nothing && sword in player)
+      {
+        print "(with ", (the)sword, ")^";
+        second = sword;
+      }
+      if (second == nothing)
+        "You don't have anything you can use to cut the spider web.";
+      if (second notin player)
+        "You're not carrying ", (the)second, ".";
+      if (second ~= axe or sword)
+        print_ret (The)second, " ", (IsOrAre)second, "n't sharp enough to cut the spider web.";
+      deadflag = 1;
+      "When you disturb the spider web, it's owner appears out of nowhere, drops onto your shoulder and gives you a painful bite. You try to brush it away, but your", (string)EYES_GO_BLURRY_AND_YOU_PASS_OUT;
+    Touch:
+      "No way, the vibrations will attract the spider.";
+  ],
+has static;
+
+!========================================
+! Room 18: Ridge Overlooking Chasm
+!========================================
+Object room18 "Ridge Overlooking Chasm"
+with
+  description "You've reached a narrow rocky ridge overlooking a bottomless chasm. A long suspension bridge crosses it to the east until it reaches the opposite side. A narrow opening to the west reveals the mouth of the tunnel that you passed through earlier in order to get here.",
+  e_to
+  [;
+    if (bridge hasnt general)
+    {
+      deadflag = 1;
+      "When you place your weight on the bridge, one of the support ropes snaps and the bridge begins to sway dangerously. You're thrown off balance and the bridge suddenly tilts to one side. You can't grab the support ropes in time and fall screaming towards the bottom of the chasm. You now regret not examining the bridge to make sure it was safe before walking across it.";
+    }
+    return room19;
+  ],
+  w_to room17,
+  d_to CANT_SEE_BOTTOM,
+  before
+  [;
+    Hint:
+      if (bridge has general)
+        "Cross the bridge.";
+      print "Have you examined the bridge and the support ropes? You'll need to repair the frayed rope before you can cross. ";
+      if (laces in player)
+        "The laces are strong enough to repair it.";
+      print "Come back after you've ";
+      if (room13 hasnt visited)
+        "been to the mountain pass.";
+      if (warrior hasnt general)
+        "dealt with the warrior.";
+      if (sandals in nothing)
+        "found the warrior's sandals.";
+      if (laces has scenery)
+        "unlaced the warrior's sandals.";
+      else
+        "got the laces.";
+    Jump:
+      print_ret (string)JUMPING_WOULD_BE_FATAL;
+  ],
+has light;
+
+!----------------------------------------
+! Ridge
+!----------------------------------------
+Object "ridge" room18
+with
+  name 'narrow' 'rocky' 'ridge',
+  description "The ridge is very narrow, so watch your step.",
+has scenery;
+
+!----------------------------------------
+! Chasm (floating object)
+!----------------------------------------
+Object "chasm"
+with
+  name 'bottomless' 'chasm' 'rock' 'wall' 'walls' 'of',
+  description "You didn't think you were afraid of heights, but this chasm has changed your mind.",
+  before
+  [;
+    Climb, Enter:
+      <<Go FAKE_D_OBJ>>;
+    Receive:
+      "Don't throw ", (the)noun, " into the chasm, or you'll never get ", (ItOrThem)noun, " back again.";
+  ],
+  found_in room18 room19 room20,
+has scenery;
+
+!----------------------------------------
+! Mouth of tunnel
+!----------------------------------------
+Object "mouth of the tunnel" room18
+with
+  name 'mouth' 'of' 'tunnel' 'narrow' 'opening',
+  description "The mouth of the tunnel looks very appealing compared to the depths of the chasm.",
+  before
+  [;
+    Enter:
+      <<Go FAKE_W_OBJ>>;
+  ],
+has scenery;
+
+!----------------------------------------
+! Suspension bridge (floating object)
+!----------------------------------------
+Object bridge "bridge"
+with
+  parse_name
+  [ nw i flag;
+    nw = NextWord();
+    while (nw == 'long' or 'rope' or 'suspension' or 'bridge')
+    {
+      i++;
+      if (nw == 'rope')
+        flag++;
+      nw = NextWord();
+    }
+    if (i == flag)
+      return 0;
+    return i;
+  ],
+  description
+  [;
+    print "It's a rope suspension bridge with wooden planks forming the walkway.";
+    if (self in room18 && self hasnt general)
+      print " One of the support ropes is dangerously frayed. It could snap at any moment.";
+    "";
+  ],
+  before
+  [;
+    Enter:
+      if (self in room18)
+        <<Go FAKE_E_OBJ>>;
+      if (self in room20)
+        <<Go FAKE_W_OBJ>>;
+      "You're already on the bridge. Which direction do you want to go?";
+    Repair:
+      if (self has general)
+        "It's already been repaired and looks safe to cross.";
+      if (second == nothing && laces in player)
+      {
+        print "(with the laces)^";
+        second = laces;
+      }
+      if (second == nothing)
+        "And how do you propose to do that?";
+      if (second ~= laces)
+        "You can't very well repair the support rope with ", (a)second, ".";
+      give self general;
+      move laces to limbo;
+      "You tie the laces to the frayed support rope and pull it tight. It feels robust, so the support rope is not likely to snap in the foreseeable future.";
+  ],
+  found_in room18 room19 room20,
+has scenery;
+
+!----------------------------------------
+! Support ropes (floating object)
+!----------------------------------------
+Object ropes "support ropes"
+with
+  name 'support' 'rope' 'ropes',
+  description
+  [;
+    if (self notin room18)
+      "The support ropes along this part of the bridge look pretty robust. It must have only been that one at the western end of the bridge that needed repairing.";
+    print "One of the support ropes ";
+    if (bridge hasnt general)
+      "is dangerously frayed. It could snap at any moment.";
+    else
+      "has been repaired with leather laces. It looks pretty robust now.";
+  ],
+  before
+  [;
+    Repair:
+      <<Repair bridge second>>;
+    Tie:
+      if (second == nothing && laces in player)
+      {
+        print "(with the laces)^";
+        second = laces;
+      }
+      if (second == nothing)
+        "You don't have anything to tie them with.";
+      if (second ~= laces)
+        "You can't tie the support ropes with ", (the)second, ".";
+      <<Repair bridge second>>;
+
+  ],
+  found_in room18 room19 room20,
+has pluralname scenery;
+
+!----------------------------------------
+! Walkway (floating object)
+!----------------------------------------
+Object "walkway"
+with
+  name 'walkway' 'wooden' 'plank' 'planks',
+  description "The walkway is made of wooden planks, but they all look very solid.",
+  found_in room18 room19 room20,
+has scenery;
+
+!========================================
+! Room 19: Suspension Bridge
+!========================================
+Object room19 "Suspension Bridge"
+with
+  description "You're on a suspension bridge that extends east to west until it meets the two rock walls on the opposite sides of the chasm. Looking down through the cracks in the walkway beneath your feet, you realise that the bottom of the chasm is so far away, that it appears to be bottomless and your grip tightens around the ropes of the bridge. You'll feel much better when you're back on solid ground.",
+  e_to room20,
+  w_to room18,
+  d_to CANT_SEE_BOTTOM,
+  before
+  [;
+    Hint:
+      if (room20 hasnt visited)
+        "Keep going.";
+    Jump:
+      "The suspension bridge is already swaying slightly under your weight. You don't want to make things any worse than they already are.";
+  ],
+has light;
+
+!========================================
+! Room 20: Eastern End of Bridge
+!========================================
+Object room20 "Eastern End of Bridge"
+with
+  description "You've reached the eastern end of the suspension bridge. A path climbs up the remaining wall of the chasm, but you can't see what's beyond.",
+  w_to room19,
+  u_to room21,
+  d_to CANT_SEE_BOTTOM,
+  before
+  [;
+    Hint:
+      if (room21 hasnt visited)
+        "Keep going.";
+    Jump:
+      print_ret (string)JUMPING_WOULD_BE_FATAL;
+  ],
+has light;
+
+!----------------------------------------
+! Rugged path (floating object)
+!----------------------------------------
+Object "path"
+with
+  name 'long' 'rugged' 'path',
+  description "The path is quite steep.",
+  found_in room20 room21 room22,
+has scenery;
+
+!========================================
+! Room 21: Rugged Path
+!========================================
+Object room21 "Rugged Path"
+with
+  description "You find yourself on a long, rugged path that climbs higher up the slope until it stops at the foot of a stone tower. Climbing down the path leads back to the eastern end of the long suspension bridge that allowed you to get here.",
+  u_to room22,
+  d_to room20,
+  before
+  [;
+    Hint:
+      if (room22 hasnt visited)
+        "Keep going.";
+  ],
+has light;
+
+!========================================
+! Room 22: Foot of Stone Tower
+!========================================
+Object room22 "Foot of Stone Tower"
+with
+  description "You're standing at the foot of an imposing stone tower. The front door of the tower faces you to the north. Otherwise, you can skirt the base of the tower to the east and west. A path leads down to the suspension bridge.",
+  n_to front_door,
+  e_to room23,
+  w_to room23,
+  d_to room21,
+  before
+  [;
+    Hint:
+      if (room23 hasnt visited)
+        "If you can't get in the front door, try the back.";
+      "You can't do anything for the stone corpses, so deal with Grenhor first.";
+  ],
+  each_turn
+  [;
+    if (helda in self)
+    {
+      deadflag = 2;
+      "^When you emerge into the sunlight outside the tower, you see that the stone corpses are no longer stone, but living, breathing soldiers. They're clapping and cheering as they rejoice in their new-found freedom. Grenhor's spell is broken. If the spell on the soldiers is broken, then you reason that the spell on Garmon must also be broken.^^When the soldiers see you emerge from the door, they hoist you onto their shoulders and treat you as a hero. Helda is overcome in the excitement and joins in the celebrations.^^Congratulations, Zoran. You have defeated the Prince of Evil, thus breaking his spells and freeing the beautiful Helda so that she can be reunited with her beloved Garmon.";
+    }
+  ],
+has light;
+
+!----------------------------------------
+! Stone tower (floating object)
+!----------------------------------------
+Object "tower"
+with
+  name 'foot' 'of' 'imposing' 'menacing' 'stone' 'tower' 'castle' 'grenhor^s' 'lair',
+  description
+  [;
+    print "The stone tower is no doubt Grenhor's castle. He chose this location wisely, as the tower is protected by the mountains, the chasm and the steep terrain. ";
+    if (self in room21)
+      "You need to get closer.";
+    if (self in room22)
+      "Now that you're here, it looks quite menacing as it looms over you.";
+    else
+      "Your only concern now is how to get in.";
+    ],
+  found_in room21 room22 room23,
+has scenery;
+
+!----------------------------------------
+! Front door (floating object)
+!----------------------------------------
+Object front_door "front door"
+with
+  name 'front' 'door',
+  description
+  [;
+    print "It's a tall wooden door that's the height of three men. It's currently ";
+    if (self has open)
+      "open.";
+    print "closed";
+    if (self in room22)
+      " and you can see no way of opening it.";
+    if (self has locked)
+      " and locked by a huge timber beam sitting in iron brackets.";
+    ".";
+  ],
+  door_dir
+  [;
+    if (self in room22)
+      return n_to;
+    else
+      return s_to;
+  ],
+  door_to
+  [;
+    if (self in room22)
+      return room26;
+    if (helda has general)
+      move helda to room22;
+    return room22;
+  ],
+  before
+  [;
+    if (self in room26 && action ~= ##Examine && grenhor hasnt general)
+      "You can't get past Grenhor to get to the front door.";
+    Attack, Cut:
+      if (self in room22)
+        "Some unknown form of magic repels your attack.";
+    Unlock:
+      "You can't see a keyhole and you don't have the key anyway.";
+  ],
+  found_in room22 room26,
+has door openable locked scenery;
+
+!----------------------------------------
+! Corpses
+!----------------------------------------
+Object corpses "stone corpses" room22
+with
+  name 'stone' 'corpses' 'bodies',
+  description "The stone corpses are frozen in time, as though they had been solidified in mid battle. On many of their frozen faces, you see expressions of terror and confusion.",
+  before
+  [;
+    Attack:
+      "They might still be alive inside their stone bodies, so don't risk doing them any further harm.";
+    Pull, Push, Take, Turn:
+      "They're too heavy.";
+  ],
+has pluralname static;
+
+!----------------------------------------
+! Soldiers
+!----------------------------------------
+Object soldiers "soldiers"
+with
+  name 'soldiers',
+  description "The soldiers are rejoicing.",
+has animate pluralname;
+
+!========================================
+! Room 23: Behind Stone Tower
+!========================================
+Object room23 "Behind Stone Tower"
+with
+  description "You're behind the stone tower, where a huge catapult stands still and silent like a large sleeping monster. Around its heavy structure lie the bodies of those who tried to use it to breach the tower. The bodies are charred, whereas the ground around them is untouched by fire. You can go east and west around the base of the tower, where you can see more bodies.",
+  e_to room22,
+  w_to room22,
+  in_to
+  [;
+    print "You clamber into the spoon of the catapult.^^";
+    return room24;
+  ],
+  before
+  [;
+    Hint:
+      "That catapult looks like your only way into the tower, but you'll have to climb into the spoon first.";
+    Smell:
+      if (noun == nothing)
+        "You smell the stench of death and burnt flesh.";
+  ],
+has light;
+
+!----------------------------------------
+! Catapult (floating object)
+!----------------------------------------
+Object "catapult"
+with
+  name 'huge' 'catapult' 'sturdy' 'war' 'machine',
+  description "The catapult is a heavy wooden war machine unlike anything you've seen before. You can see that heavy stones would be placed in the spoon of the machine, a rope tied to the spoon pulled tight, then released to launch the stones to breach the castle's walls. The rope is currently pulled taut and tied to a ring in readiness for the next assault.",
+  before
+  [;
+    Climb:
+      if (self in room23)
+        <<Go FAKE_IN_OBJ>>;
+      else
+        <<Go FAKE_OUT_OBJ>>;
+    Enter:
+      if (self in room23)
+        <<Go FAKE_IN_OBJ>>;
+      else
+        "You're already in it.";
+    Exit:
+      if (self in room24)
+        <<Go FAKE_OUT_OBJ>>;
+      else
+        "You're not in it.";
+  ],
+  found_in room23 room24,
+has scenery;
+
+!----------------------------------------
+! Rope (floating object)
+!----------------------------------------
+Object rope "rope"
+with
+  name 'rope',
+  description "The rope ties the spoon to a ring on the body of the catapult. It's pulled taut, ready for the next assault.",
+  before
+  [ x y;
+    Cut:
+      if (second == nothing && sword in player)
+      {
+        print "(with ", (the)sword, ")^";
+        second = sword;
+      }
+      if (second == nothing && axe in player)
+      {
+        print "(with the axe)^";
+        second = axe;
+      }
+      if (second == nothing)
+        print_ret (string)YOU_DONT_HAVE_ANYTHING_SHARP_ENOUGH;
+      if (second notin player)
+        "You're not carrying ", (the)second, ".";
+      if (second ~= sword or axe)
+        print_ret (The)second, " ", (IsOrAre)second, "n't sharp enough to cut the rope.";
+      if (location == room24 && ~~(TestScope(sword) && TestScope(amulet)))
+        "Wait! Aren't you missing something?";
+      remove rope;
+      print "You cut the rope with ", (the)second, ". The catapult snaps and its wooden structure jumps off the ground as the spoon swings forward at tremendous speed";
+      if (location == room23)
+      {
+        if (stones in room24)
+        {
+          deadflag = 1;
+          " throwing the stones over the castle wall. Grenhor thinks he's under attack (which he is) and comes out to investigate. When he sees you at the base of the catapult. He casts a spell that fries you to a crisp.";
+        }
+        else
+        {
+          deadflag = 3;
+          ". As there was nothing in the spoon, the assault is harmless, but you've lost your only means of entering the castle.";
+        }
+      }
+      print " and you're thrown onto the top of the tower, where you come to a painful landing";
+      if (stones in player or room24)
+      {
+        deadflag = 1;
+        " accompanied by the stones which crush you to death.";
+      }
+      print ". You pick yourself up off the ground, sore and bruised, but nothing seems to be broken.^^";
+      !Move contents of spoon to top of tower
+      x = child(room24);
+      while (x)
+      {
+        y = sibling(x);!Save for next loop
+        if (x hasnt animate or scenery or static)
+          move x to room25;
+        x = y;
+      }
+      !Now move the player
+      PlayerTo(room25, 2);
+      rtrue;
+    Untie:
+      "The tension on the rope prevents you from untying it. You'll have to cut it instead.";
+  ],
+  found_in room23 room24,
+has scenery;
+
+!----------------------------------------
+! Ring (floating object)
+!----------------------------------------
+Object "ring"
+with
+  name 'ring',
+  description "The ring is attached to the base of the catapult and the rope is tied to the ring.",
+  found_in room23 room24,
+has scenery;
+
+!----------------------------------------
+! Spoon (floating object)
+!----------------------------------------
+Object "spoon"
+with
+  name 'large' 'spoon' 'spoon-shaped' 'structure',
+  description
+  [;
+    print "The aptly-named spoon is a spoon-shaped device used to hold the projectiles to be launched by the catapult.";
+    if (self in room24)
+      print " You're currently sitting in it.";
+    "";
+  ],
+  before
+  [;
+    Climb:
+      if (self in room23)
+        <<Go FAKE_IN_OBJ>>;
+      else
+        <<Go FAKE_OUT_OBJ>>;
+    Enter:
+      if (self in room23)
+        <<Go FAKE_IN_OBJ>>;
+    Exit:
+      if (self in room24)
+        <<Go FAKE_OUT_OBJ>>;
+    Receive:
+      if (noun in player)
+      {
+        move noun to room24;
+        PrintMsg(MSG_INSERT_DEFAULT);
+        rtrue;
+      }
+    Search:
+      if (self in room23)
+        "The spoon is quite deep, so it's difficult to see inside. You can climb into it if you want to take a closer look.";
+  ],
+  found_in room23 room24,
+has scenery;
+
+!----------------------------------------
+! Bodies
+!----------------------------------------
+Object "charred bodies" room23
+with
+  name 'corpse' 'corpses' 'body' 'bodies' 'charred' 'burnt' 'burned',
+  description "They're burnt beyond recognition. What evil magic could have caused such devastation?",
+  before
+  [;
+    Attack:
+      "Leave them alone. They've already seen enough horror at the hands of the Prince of Evil.";
+    Pull, Push, Take, Turn:
+      "They're too heavy.";
+  ],
+has pluralname static;
+
+!========================================
+! Room 24: In Spoon of Catapult
+!========================================
+Object room24 "In Spoon of Catapult"
+with
+  description "After climbing over the sturdy war machine, you're now positioned inside the large spoon-shaped structure in which the stones are placed prior to being launched at their target. Below you, the rope that supports the spoon of the catapult is tied to a large metal ring and pulled taut ready for the next salvo.",
+  d_to room23, !See Go below
+  out_to room23, !See Go below
+  before
+  [;
+    Go:
+      if (selected_direction == d_to or out_to)
+        print "You climb out of the spoon of the catapult and drop to the ground below.^^";
+    Hint:
+      if (TestScope(stones))
+        "You'd better throw those stones out of the spoon if you don't want to get pulverised.";
+      if (~~TestScope(sword) || ~~TestScope(amulet))
+        "Make sure you've got everything the old man told you about before catapulting yourself beyond the point of no return.";
+      if (sword notin player && axe notin player)
+        "You'll need something sharp to cut the rope.";
+      "What are you waiting for? Cut the rope.";
+  ],
+has light;
+
+!----------------------------------------
+! Very heavy stones
+!----------------------------------------
+Object stones "very heavy stones" room24
+with
+  name 'very' 'heavy' 'stones' 'rocks',
+  description "They're heavy stones, each about the size of a human head.",
+  react_before
+  [;
+    Take:
+      if (noun ~= self && self in player)
+        "You'll have to drop the heavy stones before you can pick up anything else.";
+  ],
+  before
+  [;
+    Count:
+      "There's three of them.";
+    Take:
+      if (~~HandsFree())
+        "They're too heavy. You'll have to drop everything you're carrying.";
+    ThrowAt:
+      if (self in player && player in room24)
+      {
+        move stones to room23;
+        "You throw the stones over the edge of the spoon and they land at the foot of the catapult.";
+      }
+  ],
+has pluralname;
+
+!========================================
+! Room 25: Top of Tower
+!========================================
+Object room25 "Top of Tower"
+with
+  description "You've reached the top of the tower where you find an archway covering a stairway leading down into the interior of the tower. Apart from that, there is no escape from the tower, so you have no choice but to enter it.",
+  d_to
+  [;
+    if (grenhor hasnt general)
+    {
+      grenhor.time_left = 0;
+      StartDaemon(grenhor);
+    }
+    return room26;
+  ],
+  before
+  [;
+    Hint:
+      if (room26 hasnt visited)
+        "You can't escape from the tower, so the only way is down the stairs.";
+  ],
+has light;
+
+!----------------------------------------
+! Top of tower
+!----------------------------------------
+Object "tower" room25
+with
+  name 'top' 'of' 'tower' 'castle',
+  description "This is the top of Grenhor's castle and there's no escape.",
+has scenery;
+
+!----------------------------------------
+! Archway
+!----------------------------------------
+Object "archway" room25
+with
+  name 'archway' 'simple' 'stone' 'arch',
+  description "It's a simple stone arch that covers the stairway leading into the interior of the castle.",
+  before
+  [;
+    Enter:
+      <<Go FAKE_D_OBJ>>;
+  ],
+has scenery;
+
+!----------------------------------------
+! Stairs (floating object)
+!----------------------------------------
+Object "stairs"
+with
+  name 'stair' 'stairs' 'stairway' 'staircase',
+  description
+  [;
+    print "They're stone stairs that go ";
+    if (self in room25)
+      print "down into the interior";
+    else
+      print "up to the top";
+    " of the tower.";
+  ],
+  before
+  [;
+    Climb:
+      if (self in room25)
+        <<Go FAKE_D_OBJ>>;
+      else
+        <<Go FAKE_U_OBJ>>;
+  ],
+  found_in room25 room26,
+has scenery;
+
+!========================================
+! Room 26: Sumptuous Hall
+!========================================
+Object room26 "Sumptuous Hall"
+with
+  description "You've arrived in a sumptuous hall with walls covered in strange symbols. On the floor of the hall, you see large carpets embroidered in silver and cushions made of even more precious fabrics. The exit from here is via the front door to the south, otherwise you can retreat back up the stairs.",
+  u_to
+  [;
+    if (grenhor hasnt general)
+    {
+      StopDaemon(grenhor);
+      print "You retreat from Grenhor's lair, but there's no retreat from the tower. You're trapped and will have to face him sooner or later.^^";
+    }
+    return room25;
+  ],
+  s_to front_door,!Conditional, see below
+  out_to front_door,!Conditional, see below
+  before
+  [;
+    Go:
+      if (selected_direction == s_to or out_to)
+      {
+        if (grenhor hasnt general)
+          "You can't get past Grenhor to get to the front door.";
+        if (front_door has open && helda hasnt general)
+          "You can't leave Helda behind.";
+      }
+    Hint:
+      if (grenhor hasnt general)
+      {
+        if (amulet hasnt worn)
+          "If Grenhor attacks, you'll need to be protected from his magic.";
+        else
+          "Attack Grenhor before he attacks you.";
+      }
+      if (helda hasnt general)
+        "Wake Helda.";
+      if (beam in brackets)
+        "Try lifting the beam to unlock the front door.";
+      if (front_door hasnt open)
+        "Open the door.";
+      "Get out of here.";
+    Smell:
+      if (noun == nothing)
+        "You smell the scent of sweet perfumes.";
+  ],
+has light;
+
+!----------------------------------------
+! Hall
+!----------------------------------------
+Object "hall" room26
+with
+  name 'sumptuous' 'hall' 'hallway' 'walls' 'strange' 'symbols',
+  description "The walls of the hall are covered in strange symbols that are meaningless to you.",
+has scenery;
+
+!----------------------------------------
+! Carpets
+!----------------------------------------
+Object "carpets" room26
+with
+  name 'large' 'carpet' 'carpets' 'floor' 'embroidered' 'silver' 'thread',
+  description "The floor of the hallway is covered in large carpets from foreign lands. They're embroidered in silver thread, so no doubt very valuable.",
+has pluralname scenery;
+
+!----------------------------------------
+! Cushions
+!----------------------------------------
+Object "cushions" room26
+with
+  name 'cushion' 'cushions' 'precious' 'fabric' 'fabrics',
+  description
+  [;
+    print "The numerous cushions are very plush and made from precious fabrics.";
+    if (helda hasnt general)
+      print " Helda is asleep on the cushions.";
+    "";
+  ],
+has pluralname scenery;
+
+!----------------------------------------
+! Iron brackets
+!----------------------------------------
+Object brackets "iron brackets" room26
+with
+  name 'iron' 'bracket' 'brackets' 'wall',
+  description
+  [;
+    print "There are iron brackets bolted to the wall on either side of the front door. ";
+    <<Search self>>;
+  ],
+  before
+  [;
+    if (action ~= ##Examine && grenhor hasnt general)
+      "You can't get past Grenhor to get to the front door.";
+    Receive:
+      if (noun ~= beam)
+        "The only thing that belongs on the brackets is the heavy timber beam.";
+      if (beam in self)
+        "The beam is already on the brackets.";
+      else
+        "You'll need to pick it up first.";
+    Pull, Take:
+      "You try pulling the brackets, but they're firmly attached to the wall.";
+  ],
+has pluralname scenery supporter;
+
+!----------------------------------------
+! Timber beam
+!----------------------------------------
+Object beam "timber beam" brackets
+with
+  name 'massive' 'huge' 'timber' 'beam',
+  description
+  [;
+    print "It's a massive timber beam used to lock the front door of the tower.";
+    if (self notin brackets)
+      print " It's now lying on the floor and there it shall stay.";
+    "";
+  ],
+  before
+  [;
+    if (action ~= ##Examine && grenhor hasnt general)
+      "You can't get past Grenhor to get to the front door.";
+    Pull, Push, Turn:
+      if (self in brackets)
+        "Try lifting it.";
+      else
+        "It's pretty heavy, so leave it where it is, as you won't need it.";
+    Take:
+      if (self notin brackets)
+        "It's extremely heavy, so leave it where it lies.";
+      move self to location;
+      give front_door ~locked;
+      "You lift the timber beam out of the brackets, but it's extremely heavy, so you drop it on the floor.";
+  ],
+has;
+
+!----------------------------------------
+! Grenhor
+!----------------------------------------
+Object grenhor "Grenhor" room26
+with
+  article
+  [;
+    if (self has general)
+      print "the";
+  ],
+  short_name
+  [;
+    if (self has general)
+    {
+      print "body of ";
+      rfalse;
+    }
+  ],
+  parse_name
+  [ nw i;
+    nw = NextWord();
+    while (nw == 'grenhor' or 'powerful' or 'prince' or 'of' or 'evil' || (self has general && nw == 'dead' or 'decapitated' or 'body' or 'corpse'))
+    {
+      i++;
+      nw = NextWord();
+    }
+    return i;
+  ],
+  description
+  [;
+    print "The Prince of Evil is dressed in a black cape with red trim. His ";
+    if (self hasnt general)
+      "eyes are hypnotising, so you avoid looking into them.";
+    else
+      "decapitated body lies on the floor in a pool of blood. He will do no more evil in this land.";
+  ],
+  life
+  [;
+    if (self has general)
+      "He's unlikely to respond to you now that he's dead.";
+    Ask:
+      wn = consult_from;
+      switch (NextWord())
+      {
+        'amulet':
+          if (amulet in player)
+            "~I see that you've found the amulet. You are smarter than you look, warrior, but it won't do you any good.~", (string)YOU_SUSPECT_HES_BLUFFING;
+          else
+            "~Amulet? What amulet?~";
+        'garmon':
+          "~Garmon was a fool. He had the hide to challenge me to a duel. Me! The Prince of Evil! Ha! He got what he deserved.~";
+        'him', 'himself', 'grenhor':
+          "~I am Grenhor, the Prince of Evil.~";
+        'helda':
+          "~Helda is my bride, like it or not.~";
+        'magic':
+          "~I am the Prince of Evil, master of magic.~";
+        'me', 'myself', 'self', 'zoran':
+          "~I know you are Zoran the Warrior, but I am the Prince of Evil. Your paltry weapons have no effect on my magic, so leave my castle before I turn you into a statue.~";
+        'prince', 'evil':
+          "~That's me.~";
+        'legendary', 'magical', 'sword', 'valascar':
+          if (sword in player)
+            "~I see that you've found Valascar. It won't do you any good. Its powers are only a legend.~", (string)YOU_SUSPECT_HES_BLUFFING;
+          else
+            "~I gave Valascar to Thornhound so that he could keep intruders out. As you're here, he can't have done a very good job.~";
+        'warrior':
+          "~Thornhound is the warrior that guards access to my castle. As you're here, he can't have done a very good job.~";
+        default:
+          "~I'm not here to answer your questions. How did you get into my castle, anyway?~";
+      }
+    Attack:
+      if (amulet hasnt worn)
+        "As you have no protection against Grenhor's magic, your fighting skills are useless.";
+      if (second == nothing && sword in player)
+      {
+        print "(with ", (the)sword, ")^";
+        second = sword;
+      }
+      if (second == nothing)
+        "You can't attack Grenhor with your bare hands.";
+      if (second == axe)
+        "You swing your axe, but it's repelled by Grenhor's magic.";
+      if (second ~= sword)
+        "You can't attack Grenhor with ", (ThatOrThose)second, ".";
+      give self general ~proper;
+      move head to location;
+      move blood to location;
+      remove corpses;
+      move soldiers to room22;
+      StopDaemon(self);
+      "Grenhor anticipates your move and casts a spell, but the amulet protects you from his magic. The blade of ", (the)sword, " whistles through the air and slices off Grenhor's head. The head lands with a hollow thud and rolls towards your feet. The Prince of Evil will not terrorise the people of these parts any more. Now, you just need to rescue Helda.";
+  ],
+  orders
+  [;
+    if (self has general)
+      print_ret (string)DONT_WASTE_TIME_HES_DEAD;
+    "~I don't take orders from scum like you.~";
+  ],
+  before
+  [;
+    LookUnder, Pull, Push, Search, Take, Touch, Turn:
+      if (self hasnt general)
+        "You can't get close enough to Grenhor to do that.";
+      else
+        "You don't find anything useful on Grenhor's corpse.";
+  ],
+  daemon
+  [;
+    print "^Grenhor ";
+    switch (self.time_left++)
+    {
+      0:"doesn't look happy to see that someone has invaded his castle.";
+      1:"says, ~Who are you? Give me one reason why I shouldn't burn you to a crisp.~";
+      2:"raises his hand, as though he's about to cast a spell. Act quick, before it's too late!";
+      3:StopDaemon(self);
+        print "casts a spell and a fireball engulfs you. ";
+        if (amulet has worn)
+          "Fortunately for you, the amulet protects you and the fireball dissipates. Grenhor looks surprised, then realises what's happened. ~Oh, I see that you've found the amulet. No matter, I'll think of something else.~";
+        deadflag = 1;
+        "You're burnt to a crisp.";
+    }
+  ],
+  time_left 0,
+has animate proper;
+
+!----------------------------------------
+! Black cape
+!----------------------------------------
+Object "black cape" room26
+with
+  name 'black' 'cape' 'red' 'trim',
+  description "Grenhor's black cape makes him truly look like the Prince of Evil.",
+  before
+  [;
+    Take:
+      if (grenhor hasnt general)
+        "I think Grenhor might have something to say about that.";
+      else
+        "Grenhor's cape is now stained with blood and wreaks of evil. Leave it alone.";
+  ],
+has scenery;
+
+!----------------------------------------
+! Pool of blood
+!----------------------------------------
+Object blood "pool of blood"
+with
+  name 'pool' 'of' 'blood',
+  description "It's Grenhor's blood. If you hadn't used the amulet and the legendary sword, it could have been your blood.",
+has static;
+
+!----------------------------------------
+! Head
+!----------------------------------------
+Object head "head"
+with
+  name 'head',
+  description "Grenhor's head now lies on the floor in a pool of blood.",
+  before
+  [;
+    Take:
+      "This is one trophy that you'd prefer to leave behind.";
+  ],
+has static;
+
+!----------------------------------------
+! Helda
+!----------------------------------------
+Object helda "Helda" room26
+with
+  name 'helda',
+  initial "Stretched out on the cushions, the very sweet Helda is sleeping, young and beautiful, just as you knew her back in the village.",
+  description
+  [;
+    print "Helda's beauty is beyond description. She's dressed in long, flowing, silky white robes that match her long, flowing, silky blonde hair.";
+    if (self hasnt general)
+      print " However, she's currently asleep, possibly due to one of Grenhor's spells.";
+    "";
+  ],
+  life
+  [;
+    if (grenhor hasnt general)
+      "You can't get to Helda while Grenhor blocks the way.";
+    if (self hasnt general && action ~= ##Attack or ##ThrowAt or ##WakeOther)
+      "She's asleep.";
+    Answer, Ask, Talk, Tell:
+      "Helda says, ~This is no time for talking, Zoran. Let's get out of here.~";
+    Attack, ThrowAt:
+      "Don't be silly. You went to a lot of trouble to save Helda. Why would you want to harm her?";
+    Give, Show:
+      "Helda says, ~Not now. Just get me home.~";
+    Kiss:
+      "You give Helda a little peck on the cheek and assure her that she's safe now.";
+    WakeOther:
+      if (self has general)
+        "She's already awake.";
+      give self general moved;
+      "You brush Helda on her shoulders and she stirs. You give her a gentle shake and she slowly opens her eyes, as though they haven't been opened for years. She blinks and looks around. ~Where am I?~ Then she sees you and the memories come flooding back. ~Zoran! What are you doing here? I was kidnapped by Grenhor and he put me in a spell. I couldn't leave.~^^You start to tell her the story of how you got here, when she notices the decapitated body of Grenhor and looks away with revulsion. She interrupts. ~Zoran, let's get out of here. You", (string)LEAD_WAY_AND_ILL_FOLLOW;
+  ],
+  orders
+  [;
+    if (self hasnt general)
+      "She can't hear you. She's asleep.";
+    "~There's no need to tell me what to do. Just", (string)LEAD_WAY_AND_ILL_FOLLOW;
+  ],
+  before
+  [;
+    Take:
+      if (self hasnt general)
+        "She's asleep.";
+      else
+        "She says, ~You lead the way. I'll follow.~";
+  ],
+has animate female proper;
+
+!========================================
+! Limbo
+!========================================
+Object limbo;
+
+!========================================
+! Printing rules
+!========================================
+[ consultWord word i;
+  for (i=0:i<WordLength(word):i++)
+    print (char)LowerCase(WordAddress(word)->i);
+];
+
+[ firstConsultWord word i;
+  for (i=0:i<WordLength(word):i++)
+    if (i == 0)
+      print (char)UpperCase(WordAddress(word)->i);
+    else
+      print (char)LowerCase(WordAddress(word)->i);
+];
+
+!========================================
+! Other routines
+!========================================
+[ _UpdateDarkness p_silent _ceil _old_darkness _darkness;
+  if (location == thedark)
+    _old_darkness = true;
+  _ceil = ScopeCeiling(player);
+  if (_LookForLightInObj(_ceil, _ceil) == false)
+    _darkness = true;
+  if (_darkness ~= _old_darkness)
+    scope_modified = true;
+  if (_darkness)
+    location = thedark;
+  else
+    location = real_location;
+  if (_darkness ~= _old_darkness && p_silent == false)
+  {
+    new_line;
+    <Look>;
+  }
+];
+
+[ HandsFree obj count;
+  count = 0;
+  objectloop (obj in player)
+    if (obj hasnt worn)
+      count++;
+  if (count == 0)
+    rtrue;
+  else
+    rfalse;
+];
+
+[ ImplicitGrabIfNotHeld p_noun;
+  p_noun = p_noun; !Avoid compiler warning
+  rfalse;
+];
+
+[ LowerCase c; ! for ZSCII matching ISO 8859-1
+  switch (c)
+  {
+    'A' to 'Z': c = c + 32;
+    202, 204, 212, 214, 221: c--;
+    217, 218: c = c - 2;
+    158 to 160, 167, 168, 208 to 210: c = c - 3;
+    186 to 190, 196 to 200: c = c - 5 ;
+    175 to 180: c = c - 6;
+  }
+  return c;
+];
+
+[ UpperCase c; ! for ZSCII matching ISO 8859-1
+  switch (c)
+  {
+    'a' to 'z': c = c - 32;
+    201, 203, 211, 213, 220: c++;
+    215, 216: c = c + 2;
+    155 to 157, 164, 165, 205 to 207: c = c + 3;
+    181 to 185, 191 to 195: c = c + 5 ;
+    169 to 174: c = c + 6;
+  }
+  return c;
+];
+
+!========================================
+! Grammar
+!========================================
+Extend 'ask'
+  * 'about' topic -> AskAbout;
+
+Extend 'blow' replace
+  * noun -> Blow
+  * 'on'/'onto' noun -> Blow
+  * 'out' noun -> Extinguish
+  * noun 'out' -> Extinguish;
+
+Extend 'climb'
+  * 'up' -> Ascend
+  * 'up' noun -> Ascend
+  * 'down' -> Descend
+  * 'down' noun -> Descend
+  * 'in'/'into'/'on'/'onto'/'through' noun -> Enter
+  * 'off'/'out' noun -> Exit
+  * 'off'/'out' 'of' noun -> Exit;
+
+Extend 'cut' replace
+  * noun -> Cut
+  * 'off' noun -> Cut
+  * noun 'off' -> Cut
+  * noun 'with' held -> Cut
+  * 'off' noun 'with' held -> Cut
+  * noun 'off' 'with' held -> Cut;
+
+Extend only 'fix' replace
+  * noun -> Repair
+    * noun 'with' noun -> Repair;
+
+Extend 'get' first
+  * 'down' -> Descend
+  * 'up' -> Exit;
+
+Extend only 'give' 'offer'
+  * held -> VagueGive;
+
+Extend 'lock' first
+  * noun -> Lock;
+
+Extend 'look'
+  * 'into' noun -> Search
+  * 'behind'/'under' noun -> LookUnder;
+
+Extend 'pry' replace
+  * noun -> Pry
+  * noun 'with' held -> Pry
+  * 'apart'/'open' noun 'with' held -> Pry
+  * noun 'apart'/'open' 'with' held -> Pry;
+
+Extend 'push'
+  * noun 'with' held -> Pry;
+
+Extend only 'put' first
+  * noun 'over' noun -> PutOn
+  * 'out' noun -> Extinguish
+  * noun 'out' -> Extinguish
+  * noun 'under' noun -> Pry reverse;
+
+Extend 'read' first
+  * noun -> Read;
+
+Extend only 'say' first
+  * topic -> Say;
+
+Extend 'show'
+  * held -> VagueShow;
+
+Extend only 'speak' replace
+  * -> Talk
+  * creature -> Talk
+  * noun -> Talk
+  * 'to'/'with' creature -> Talk
+  * 'to'/'with' noun -> Talk
+  * 'to'/'with' creature 'about' topic -> Ask
+  * 'to'/'with' noun 'about' topic -> Ask;
+
+Extend 'swing' replace
+  * noun -> Wave
+  * 'on' noun -> Swing;
+
+Extend only 'throw' replace
+  * held -> Drop
+  * held 'in'/'inside'/'into'/'down' noun -> Insert
+  * held 'across'/'at'/'against'/'on'/'onto'/'over' noun -> ThrowAt
+  * held 'out' 'of' noun -> ThrowAt;
+
+Extend 'tie' first
+  * noun 'around' noun -> Tie
+  * noun 'with' noun -> Tie reverse;
+
+Extend 'unlock' first
+  * noun -> Unlock;
+
+Verb meta 'about' 'info'
+  * -> About;
+
+Verb 'ascend'
+  * -> Ascend
+  * noun -> Ascend;
+
+Verb 'chuck' 'hurl' 'toss' = 'throw';
+
+Verb 'count'
+  * noun -> Count;
+
+Verb meta 'credits'
+  * -> Credits;
+
+Verb 'cross' = 'enter';
+
+Verb 'descend'
+  * -> Descend
+  * noun -> Descend;
+
+Verb 'extinguish' 'douse' 'unlight'
+  * noun -> Extinguish;
+
+Verb meta 'help' 'instructions'
+  * -> Help;
+
+Verb 'hide'
+  * -> Hide;
+
+Verb 'hint' 'clue'
+  * -> Hint;
+
+Verb 'inspect' = 'examine';
+
+Verb 'knock' 'bang' 'rap' 'ring' 'tap'
+  * 'at'/'on' noun -> Attack
+  * noun -> Attack;
+
+Verb 'mend' 'repair'
+  * noun -> Repair
+  * noun 'with' noun -> Repair;
+
+Verb 'lift' 'raise'
+  * noun -> Lift
+  * 'up' noun -> Lift
+  * noun 'up' -> Lift;
+
+Verb 'sever' 'split' = 'cut';
+
+Verb 'skin'
+  * noun -> Skin
+  * noun 'with' held -> Skin;
+
+Verb 'talk' 'babble' 'chat' 'communicate' 'converse' 'gab' 'gossip'
+  * -> Talk
+  * creature -> Talk
+  * noun -> Talk
+  * 'to'/'with' creature -> Talk
+  * 'to'/'with' noun -> Talk
+  * 'to'/'with' creature 'about' topic -> Ask
+  * 'to'/'with' noun 'about' topic -> Ask;
+
+Verb 'thank'
+  * creature -> Thank;
+
+Verb 'untie' 'disconnect' 'detach' 'release' 'unfasten' 'unlace' 'unthread'
+  * noun -> Untie
+  * noun 'from' noun -> Untie;
+
+Verb 'use'
+  * noun -> Use;
+
+Verb 'xyzzy' 'plover' 'plugh' 'yoho'
+  * -> MagicWord;
+
+!========================================
+! Actions
+!========================================
+[ AboutSub;
+  print "This game is an adaptation of the Italian adventure 'Zoran il Guerriero: L'Ombra di Garmon' by Bonaventura Di Bello. It was originally written using The Quill and Illustrator and published by Edizioni Hobby S.r.l. on the cover tape of 'Viking', no. 9, October 1987 for the ZX Spectrum and Commodore 64.^^The data was extracted from the C64 version using UnQuill, translated to English and rewritten for a modern audience with the original author's permission. The new version includes many enhancements that weren't in the original. The coding was done using Inform 6 and the PunyInform library.^^";
+  <<Credits>>;
+];
+
+[ AscendSub;
+  <<Go FAKE_U_OBJ>>;
+];
+
+[ AskAboutSub x count npc;
+  objectloop (x in location && x has animate && x ~= player)
+  {
+    count++;
+    npc = x;
+  }
+  if (count == 0)
+    "There's no one here to answer your questions.";
+  if (count == 1)
+    <<Ask npc noun>>;
+  print_ret (string)AS_THERE_ARE_MULTIPLE_CHARACTERS_HERE, "ask, e.g. ASK MAN ABOUT DOG.";
+];
+
+[ CountSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  if (noun has pluralname)
+    "There's more than one.";
+  "There's only one.";
+];
+
+[ CreditsSub;
+  "Original concept, game design and coding by Bonaventura Di Bello.^English translation, game redesign and coding by Garry Francis.^Play testing by Gianluca Girelli, Jade J Aincioa, Johan Berntsson, Larry Horsfield, Pablo Martinez and Robert Eggleston.";
+];
+
+[ DescendSub;
+  <<Go FAKE_D_OBJ>>;
+];
+
+[ ExtinguishSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You can't extinguish ", (ThatOrThose)noun, ".";
+];
+
+[ GoSub _prop;
+  if (selected_direction == ne_to or nw_to or se_to or sw_to)
+    "There are no diagonal directions in this game.";
+  _prop = selected_direction;
+#Iftrue RUNTIME_ERRORS > RTE_MINIMUM;
+  if (_prop == 0)
+    return _RunTimeError(ERR_INVALID_DIR_PROP);
+#Endif;
+  return GoDir(_prop);
+];
+
+[ HelpSub;
+  "Tell me what to do using simple commands starting with a verb.^^Use LOOK (or L) to refresh the location description. Identify all the objects in the description and EXAMINE (or X) each one. Read responses carefully for hints.^^Use compass directions (N, S, E, W, U and D) to move around. Draw a map as you go.^^Use GET or TAKE to take objects and DROP to drop them again. Use WEAR to wear things like clothing and REMOVE to remove anything that's currently worn. Use INVENTORY (or I) to see what you're carrying and wearing.^^Use AGAIN (or G) to repeat the last command.^^Use UNDO to undo the last command if you make a mistake.^^Use SAVE to save the game and RESTORE to restore it again.^^There are over 100 verbs that you can use, so if something doesn't work, try a different verb or a different way of doing things. Use HINT if you get stuck.^^For full instructions, see the game page at <https://bdb-project.itch.io/spirit-of-garmon>.";
+];
+
+[ HideSub;
+  "There's nowhere to hide.";
+];
+
+[ HintSub;
+  "There doesn't seem to be anything to do here at the moment. Make sure you examine everything you find and draw a map.";
+];
+
+[ LiftSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  if (noun has animate or scenery or static)
+    "You can't lift ", (ThatOrThose)noun, ".";
+  <<Take noun>>;
+];
+
+[ LockSub k;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  if (noun hasnt lockable)
+  {
+    PrintMsg(MSG_LOCK_NOT_A_LOCK, 'lock');
+    rtrue;
+  }
+  if (noun has locked)
+  {
+    PrintMsg(MSG_LOCK_ALREADY_LOCKED);
+    rtrue;
+  }
+  if (noun has open)
+  {
+    PrintMsg(MSG_LOCK_CLOSE_FIRST);
+    rtrue;
+  }
+  k = RunRoutines(noun, with_key);
+  if (k == nothing)
+    "You can't see how to lock ", (ItOrThem)noun, ".";
+  if (second == nothing && k ~= nothing && k in player)
+  {
+    second = k;
+    print "(with ", (the)second, ")^";
+  }
+  if (second == nothing)
+    "You don't have the key.";
+  if (second ~= k)
+  {
+    PrintMsg(MSG_LOCK_KEY_DOESNT_FIT);
+    rtrue;
+  }
+  give noun locked;
+  run_after_routines_msg = MSG_LOCK_DEFAULT;
+  run_after_routines_arg_1 = 'lock';
+];
+
+[ LookUnderSub;
+  if (location == thedark)
+    "But it's dark.";
+  "You find nothing of interest.";
+];
+
+[ MagicWordSub;
+  "Magic is well-known amongst your people and when you utter this magic word, you summon an image of Garmon. He smiles down on you. You feel his strength and utter, ~This is for you, my friend.~";
+];
+
+[ PrySub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  if (AfterRoutines())
+    rtrue;
+  if (keep_silent)
+    rtrue;
+  "You can't pry ", (ThatOrThose)noun, ".";
+];
+
+[ ReadSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "There's nothing legible on ", (ThatOrThose)noun, ".";
+];
+
+[ RepairSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  print_ret (CTheyreOrThats)noun, " not broken.";
+];
+
+[ SaySub i;
+  if (consult_words == 0)
+    "You have nothing to say.";
+  print "~";
+  i = consult_from;
+  print (firstConsultWord)i++;
+  while (i < consult_from + consult_words)
+    print " ", (consultWord)i++;
+  print ".~^^";
+  wn = consult_from;
+  if (consult_words == 1 && NextWord() == 'xyzzy' or 'plover' or 'plugh' or 'yoho')
+    <<MagicWord>>;
+  if (AfterRoutines())
+    rtrue;
+  "Nothing happens.";
+];
+
+[ SkinSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You can't skin ", (ThatOrThose)noun, ".";
+];
+
+[ TalkSub;
+  if (noun == nothing)
+    "You start talking to no one in particular.";
+  if (noun == player)
+    "You start talking to yourself, but it's a one-sided conversation.";
+  if (RunLife(noun, ##Talk))
+    rtrue;
+  print_ret (The)noun, " ", (IsOrAre)noun, " not very talkative.";
+];
+
+[ ThankSub;
+  if (noun == player)
+    "You start thanking yourself, then wonder what it is that you've done that's so worthy of thanking.";
+  if (RunLife(noun, ##Thank))
+    rtrue;
+  "Save you thanks for some other time.";
+];
+
+[ UnlockSub k;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  if (noun hasnt lockable)
+  {
+    PrintMsg(MSG_UNLOCK_NOT_A_LOCK, 'unlock');
+    rtrue;
+  }
+  if (noun hasnt locked)
+  {
+    PrintMsg(MSG_UNLOCK_ALREADY_UNLOCKED, 'unlock');
+    rtrue;
+  }
+  k = RunRoutines(noun, with_key);
+  if (k == nothing)
+    "You can't see how to unlock ", (ItOrThem)noun, ".";
+  if (second == nothing && k ~= nothing && k in player)
+  {
+    second = k;
+    print "(with ", (the)second, ")^";
+  }
+  if (second == nothing)
+    "You don't have the key.";
+  if (second ~= k)
+  {
+    PrintMsg(MSG_UNLOCK_KEY_DOESNT_FIT);
+    rtrue;
+  }
+  give noun ~locked;
+  run_after_routines_msg = MSG_UNLOCK_DEFAULT;
+  run_after_routines_arg_1 = 'unlock';
+];
+
+[ UntieSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You can't untie ", (ThatOrThose)noun, ".";
+];
+
+[ UseSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You'll have to be more explicit than that.";
+];
+
+[ VagueGiveSub x count npc;
+  objectloop (x in location && x has animate && x ~= player)
+  {
+    count++;
+    npc = x;
+  }
+  if (count == 0)
+    "There's no one here to give anything to.";
+  if (count == 1)
+  {
+    print "(to ", (the)npc, ")^";
+    <<Give noun npc>>;
+  }
+  print_ret (string)AS_THERE_ARE_MULTIPLE_CHARACTERS_HERE, "give ", (the)noun, " to, e.g. GIVE MAN FOOD or GIVE FOOD TO MAN.";
+];
+
+[ VagueShowSub x count npc;
+  objectloop (x in location && x has animate && x ~= player)
+  {
+    count++;
+    npc = x;
+  }
+  if (count == 0)
+    "There's no one here to show anything to.";
+  if (count == 1)
+  {
+    print "(to ", (the)npc, ")^";
+    <<Show noun npc>>;
+  }
+  print_ret (string)AS_THERE_ARE_MULTIPLE_CHARACTERS_HERE, "show ", (the)noun, " to, e.g. SHOW MAN ROCK or SHOW ROCK TO MAN.";
+];
+
+End;
